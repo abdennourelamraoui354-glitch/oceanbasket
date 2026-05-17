@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#00396f">
+<title>Ocean Basket السعودية | مطعم مأكولات بحرية فاخرة في المملكة</title>
+<meta name="description" content="أوشن باسكت السعودية — تجربة بحرية راقية بلمسة سعودية. مأكولات بحرية طازجة، سوشي، وضيافة لا تُنسى في الرياض وجدة والدمام.">
+<meta name="keywords" content="Ocean Basket Saudi, أوشن باسكت, مطاعم بحرية الرياض, seafood Riyadh, سوشي السعودية, luxury dining KSA">
+<meta property="og:title" content="Ocean Basket السعودية | Seafood Elevated">
+<meta property="og:description" content="Fresh seafood & sushi crafted with Saudi warmth — reserve your table today.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://saudiarabia.oceanbasket.com/">
+<link rel="icon" href="https://saudiarabia.oceanbasket.com/wp-content/themes/ocean-basket-child/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://saudiarabia.oceanbasket.com/wp-content/themes/ocean-basket-child/images/favicon.png">
+<meta property="og:image" content="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png">
+<link rel="preconnect" href="https://saudiarabia.oceanbasket.com" crossorigin>
+<link rel="dns-prefetch" href="https://saudiarabia.oceanbasket.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Tajawal:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#00396f;--ob-deep:#001f38;--ob-mid:#045081;--ob-light:#4a9fd8;--bg-deep:#041c2e;--bg-panel:#082a45;--sand:#ffffff;--ice:#e8f4fc;--accent:#4a9fd8;--accent-2:#7ec8e3;--gold:#d4b878;--gold-soft:rgba(212,184,120,.38);--ember:#00396f;--sea:#0077b6;--text:#f8fafc;--muted:rgba(248,250,252,.72);--ease:cubic-bezier(.22,1,.36,1);--nav-h:76px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{font-family:"Tajawal","Segoe UI",sans-serif;background:var(--bg-deep);color:var(--text);line-height:1.65;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.ar-display{font-family:"Aref Ruqaa",serif}
+.en-display{font-family:"Cormorant Garamond",Georgia,serif}
+img{max-width:100%;display:block;height:auto}
+.ico{width:1em;height:1em;display:inline-block;vertical-align:-.12em;flex-shrink:0}
+.btn .ico{width:1.05em;height:1.05em}
+.social .ico{width:1.2rem;height:1.2rem}
+.info-row .ico{width:1.15rem;margin-top:.15rem;flex-shrink:0;color:var(--gold)}
+.wa-fab .ico{width:1.45rem;height:1.45rem}
+.stars{color:var(--gold);font-size:1.08rem;letter-spacing:.18em;line-height:1;font-family:Georgia,"Times New Roman",serif;margin-bottom:1rem;display:block}
+.stars .star-half{display:inline-block;width:.47em;margin-inline-start:-.02em;overflow:hidden;vertical-align:top;opacity:.88}
+@media(prefers-reduced-motion:reduce){.hero-mesh,.hero-aurora,.hero-orbs span,.hero-scroll,.wa-fab,.hero-title-ar,.hero-main-photo,.hero-orbit-ring,.hero-stack-plate,.hero-float-pic,.hero-img-cut::after,.hero-main-stage,.hero-glass-chip,.hero-visual-stage{animation:none!important}.hero-visual-stage{--hx:0deg!important;--hy:0deg!important}.reveal{transition:none!important}}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+::selection{background:var(--gold-soft);color:var(--bg-deep)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#0a0d14}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),var(--ember));border-radius:999px}
+/* Loader */
+.loader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,var(--ob-mid),var(--bg-deep));flex-direction:column;gap:1rem;transition:opacity .8s var(--ease),visibility .8s}
+.loader.hide{opacity:0;visibility:hidden;pointer-events:none}
+.loader .brand{font-family:"Aref Ruqaa",serif;font-size:clamp(2.4rem,6vw,4rem);color:var(--sand);letter-spacing:.02em;position:relative;animation:brandIn 1s var(--ease) forwards}
+.loader .brand::after{content:"";position:absolute;inset:-8px -14%;border-radius:999px;border:1px solid rgba(74,159,216,.28);animation:ringPulse 1.6s ease-out infinite}
+.loader .sub{font-family:"Cormorant Garamond",serif;font-size:clamp(.95rem,2.5vw,1.15rem);color:var(--gold);letter-spacing:.35em;text-transform:uppercase;opacity:0;animation:fadeUp .75s var(--ease) .28s forwards}
+@keyframes brandIn{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes ringPulse{0%{opacity:.9;transform:scale(.92)}70%{opacity:0;transform:scale(1.06)}100%{opacity:0}}
+/* Navbar */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(1rem,4vw,3rem);transition:background .5s var(--ease),backdrop-filter .5s,border-color .5s,box-shadow .5s}
+.nav.transparent{background:linear-gradient(180deg,rgba(7,9,15,.82),transparent);backdrop-filter:blur(4px);border-bottom:1px solid transparent}
+.nav.solid{background:rgba(7,9,15,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(74,159,216,.18);box-shadow:0 12px 32px rgba(0,0,0,.38)}
+@media(max-width:768px){.nav.transparent,.nav.solid{backdrop-filter:none}}
+.logo{display:flex;align-items:center;gap:.45rem;text-decoration:none;color:var(--sand);transition:opacity .3s}
+.logo:hover{opacity:.92}
+.logo-svg{display:flex;align-items:center;line-height:0}
+.logo-svg svg{display:block;width:auto;height:auto}
+.logo-svg--icon svg{height:clamp(34px,7.5vw,44px);width:auto}
+.logo-svg--word svg{height:clamp(19px,4.2vw,26px);width:auto;min-width:110px}
+.logo--footer .logo-svg--icon svg{height:clamp(28px,6vw,36px)}
+.logo--footer .logo-svg--word svg{height:clamp(16px,3.6vw,22px);min-width:96px}
+.nav-links{display:flex;gap:clamp(.75rem,2vw,1.75rem);align-items:center;list-style:none;font-size:.92rem;font-weight:500}
+.nav-links a{position:relative;padding:.35rem 0;color:var(--muted);transition:color .35s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform .45s var(--ease)}
+.nav-links a:hover{color:var(--sand)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.88rem;border:1px solid transparent;cursor:pointer;transition:transform .4s var(--ease),box-shadow .4s,border-color .35s,background .35s,color .35s}
+.btn:active{transform:translateY(1px) scale(.985)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#f0e6cc 45%,var(--gold));color:var(--ob-deep);box-shadow:0 12px 36px rgba(212,184,120,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 48px rgba(212,184,120,.45)}
+.btn-ghost{border-color:rgba(74,159,216,.45);color:var(--sand);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--gold);background:rgba(74,159,216,.12);box-shadow:0 0 22px var(--gold-soft)}
+.nav-toggle{display:none;background:none;border:none;color:var(--sand);font-size:1.5rem;cursor:pointer;padding:.25rem}
+@media(max-width:900px){.nav{flex-wrap:wrap;gap:.5rem}.nav-cta .btn-ghost{display:none}.nav-toggle{display:block;margin-inline-start:auto}.nav-links{position:fixed;top:var(--nav-h);left:0;right:0;z-index:899;background:rgba(7,9,15,.97);flex-direction:column;align-items:flex-start;gap:1rem;padding:1.25rem 1.5rem 1.5rem;border-bottom:1px solid rgba(74,159,216,.2);transform:translateY(-120%);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .35s}.nav-links.open{transform:none;opacity:1;pointer-events:auto}}
+/* Hero — zero external images, GPU-light layers */
+.hero{min-height:100vh;position:relative;display:grid;align-items:center;padding:calc(var(--nav-h)+3rem) clamp(1.25rem,5vw,4rem) 4rem;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(155deg,var(--ob-deep) 0%,#052742 42%,var(--ob) 72%,#023a63 100%);z-index:0}
+.hero-mesh{position:absolute;inset:-60%;opacity:.55;background:conic-gradient(from 210deg at 50% 45%,rgba(74,159,216,.14),transparent 18%,rgba(8,47,73,.48),transparent 38%,rgba(14,165,233,.14),transparent 58%,rgba(74,159,216,.1),transparent 78%);animation:meshDrift 22s linear infinite}
+@keyframes meshDrift{to{transform:rotate(360deg)}}
+.hero-aurora{position:absolute;inset:0;background:radial-gradient(ellipse 90% 55% at 75% 15%,rgba(74,159,216,.2),transparent 52%),radial-gradient(ellipse 70% 50% at 10% 70%,rgba(12,74,110,.42),transparent 48%);animation:auroraBreath 10s ease-in-out infinite alternate}
+@keyframes auroraBreath{0%{opacity:.65;transform:scale(1)}100%{opacity:1;transform:scale(1.04)}}
+.hero-grain{position:absolute;inset:0;opacity:.05;z-index:1;background-image:repeating-linear-gradient(-11deg,transparent,transparent 3px,rgba(224,242,254,.055) 3px,rgba(224,242,254,.055) 4px);pointer-events:none}
+.hero-orbs{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-orbs span{position:absolute;border-radius:50%;filter:blur(36px);opacity:.35;animation:orbFloat 14s ease-in-out infinite}
+.hero-orbs span:nth-child(1){width:min(42vw,280px);height:min(42vw,280px);background:rgba(74,159,216,.45);top:8%;left:12%;animation-delay:0s}
+.hero-orbs span:nth-child(2){width:min(35vw,220px);height:min(35vw,220px);background:rgba(8,47,73,.52);bottom:18%;right:8%;animation-delay:-4s}
+.hero-orbs span:nth-child(3){width:min(28vw,180px);height:min(28vw,180px);background:rgba(14,165,233,.35);top:42%;right:22%;animation-delay:-7s}
+.hero-orbs span:nth-child(4){width:min(22vw,140px);height:min(22vw,140px);background:rgba(186,230,253,.22);bottom:38%;left:28%;animation-delay:-2s}
+@media(max-width:768px){.hero-orbs span:nth-child(3),.hero-orbs span:nth-child(4){display:none}}
+@keyframes orbFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(-3%,4%,0)}}
+@media(max-width:768px){.hero-mesh{animation:none;opacity:.42}}
+.hero-pattern{position:absolute;inset:0;width:100%;height:100%;z-index:3;opacity:.65;pointer-events:none}
+.hero-vignette{position:absolute;inset:0;z-index:4;background:radial-gradient(ellipse 85% 75% at 50% 45%,transparent 0%,rgba(5,7,12,.55) 72%,rgba(5,7,12,.92) 100%);pointer-events:none}
+.hero-inner{position:relative;z-index:10;max-width:1180px;margin-inline:auto;width:100%}
+.hero-split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr);gap:clamp(1.25rem,4vw,3rem);align-items:center}
+.hero-copy{display:grid;gap:2rem}
+.hero-showcase{position:relative;display:flex;align-items:center;justify-content:center;padding-block:clamp(.5rem,3vw,1.25rem)}
+.hero-visual-stage{--hx:0deg;--hy:0deg;position:relative;width:min(100%,560px);margin-inline:auto;perspective:1400px;perspective-origin:50% 42%;animation:stageBob 11s ease-in-out infinite}
+@keyframes stageBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero-orbit-ring{position:absolute;inset:-14% -10%;border-radius:50%;pointer-events:none;z-index:0;background:conic-gradient(from 120deg,rgba(212,184,120,.22),transparent 24%,rgba(74,159,216,.18),transparent 48%,rgba(212,184,120,.16),transparent 72%,rgba(74,159,216,.14));mask:radial-gradient(circle closest-side,transparent calc(100% - 5px),#000 calc(100% - 4px),#000 100%);-webkit-mask:radial-gradient(circle closest-side,transparent calc(100% - 5px),#000 calc(100% - 4px),#000 100%);animation:orbitSpin 48s linear infinite;opacity:.92;filter:blur(.3px)}
+@keyframes orbitSpin{to{transform:rotate(-360deg)}}
+.hero-stack-plate{position:absolute;inset:8% 6% -6%;border-radius:clamp(24px,6vw,40px);background:radial-gradient(ellipse 80% 70% at 50% 40%,rgba(74,159,216,.16),transparent 65%),linear-gradient(155deg,rgba(0,57,111,.45),rgba(4,24,42,.25));box-shadow:0 40px 100px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);z-index:1;pointer-events:none;animation:plateGlow 8s ease-in-out infinite alternate}
+@keyframes plateGlow{0%{opacity:.85;transform:scale(.98)}100%{opacity:1;transform:scale(1)}}
+.hero-main-stage{position:relative;z-index:4;transform-style:preserve-3d;transform:rotateX(var(--hy)) rotateY(var(--hx));transition:transform .22s ease-out;will-change:transform}
+.hero-frame-bevel{position:relative;border-radius:clamp(22px,5vw,34px);padding:clamp(5px,1.2vw,9px);background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(74,159,216,.08) 42%,rgba(0,31,56,.65));box-shadow:0 32px 90px rgba(0,0,0,.58),0 0 0 1px rgba(212,184,120,.28),inset 0 1px 0 rgba(255,255,255,.12);overflow:visible}
+.hero-frame-bevel::before{content:"";position:absolute;inset:clamp(12px,3vw,20px);border-radius:inherit;border:1px solid rgba(74,159,216,.22);pointer-events:none;z-index:3}
+.hero-img-cut{position:relative;border-radius:clamp(18px,4.2vw,28px);overflow:hidden;aspect-ratio:16/10;background:#07182a}
+.hero-img-cut::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 38%,rgba(255,255,255,.07) 48%,transparent 58%);animation:shinePass 7s ease-in-out infinite;pointer-events:none;z-index:4;mix-blend-mode:overlay}
+@keyframes shinePass{0%,70%{opacity:0;transform:translateX(-120%) skewX(-18deg)}78%{opacity:1}100%{opacity:0;transform:translateX(120%) skewX(-18deg)}}
+.hero-frame-corners{position:absolute;inset:-2px;pointer-events:none;z-index:5;border-radius:inherit}
+.hero-frame-corners::before,.hero-frame-corners::after{content:"";position:absolute;width:clamp(36px,9vw,52px);height:clamp(36px,9vw,52px);border:solid var(--gold);opacity:.85}
+.hero-frame-corners::before{inset-inline-start:-4px;inset-block-start:-4px;border-width:3px 0 0 3px;border-radius:clamp(12px,3vw,18px) 0 0 0}
+.hero-frame-corners::after{inset-inline-end:-4px;inset-block-end:-4px;border-width:0 3px 3px 0;border-radius:0 0 clamp(12px,3vw,18px) 0}
+.hero-main-photo{width:100%;height:100%;object-fit:cover;object-position:center;display:block;animation:heroKenBurns 18s ease-in-out infinite alternate,heroPhotoPulse 10s ease-in-out infinite}
+@keyframes heroKenBurns{0%{transform:scale(1)}100%{transform:scale(1.07)}}
+@keyframes heroPhotoPulse{0%,100%{filter:saturate(1.05) contrast(1.03) brightness(1)}50%{filter:saturate(1.12) contrast(1.05) brightness(1.04)}}
+.hero-float-pic{position:absolute;z-index:6;width:clamp(108px,26vw,168px);border-radius:clamp(14px,3vw,20px);overflow:hidden;border:1px solid rgba(212,184,120,.45);box-shadow:0 22px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);background:#0a1f33;animation:floatBob 6s ease-in-out infinite}
+.hero-float-pic img{width:100%;height:clamp(72px,18vw,104px);object-fit:cover;display:block}
+.hero-float-pic--fish{inset-inline-start:-6%;inset-block-end:10%;animation-delay:-1.2s}
+.hero-float-pic--sushi{inset-inline-end:-5%;inset-block-start:14%;animation-delay:-2.4s;width:clamp(100px,24vw,156px)}
+@keyframes floatBob{0%,100%{transform:translateY(0) rotate(var(--rot,-9deg))}50%{transform:translateY(-10px) rotate(calc(var(--rot,-9deg) + 2deg))}}
+.hero-float-pic--fish{--rot:-9deg}
+.hero-float-pic--sushi{--rot:11deg}
+.hero-glass-chip{position:absolute;z-index:7;display:flex;align-items:center;justify-content:center;padding:.42rem .95rem;border-radius:999px;font-size:clamp(.68rem,2vw,.8rem);font-weight:600;color:var(--sand);letter-spacing:.04em;background:rgba(8,20,36,.42);backdrop-filter:blur(12px);border:1px solid rgba(74,159,216,.35);box-shadow:0 12px 32px rgba(0,0,0,.35);white-space:nowrap}
+.hero-glass-chip--1{inset-inline-start:6%;inset-block-start:-4%;animation:chipDrift 9s ease-in-out infinite}
+.hero-glass-chip--2{inset-inline-end:4%;inset-block-end:6%;animation:chipDrift 11s ease-in-out infinite reverse}
+@keyframes chipDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(max-width:900px){.hero-split{grid-template-columns:1fr;text-align:center}.hero-copy{text-align:center}.hero-actions{justify-content:center}.hero-badge{margin-inline:auto}.hero-showcase{order:-1;margin-bottom:.35rem}.hero-visual-stage{max-width:400px}.hero-float-pic{width:clamp(92px,28vw,132px)}.hero-float-pic img{height:clamp(62px,17vw,88px)}}
+@media(max-width:520px){.hero-orbit-ring{inset:-10% -6%;opacity:.75}.hero-float-pic--sushi{display:none}.hero-glass-chip{font-size:.66rem;padding:.35rem .72rem}}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem 1rem;border-radius:999px;border:1px solid rgba(74,159,216,.35);background:rgba(14,18,28,.55);backdrop-filter:blur(6px);font-size:.82rem;color:var(--muted);letter-spacing:.06em;opacity:0;animation:rise .85s var(--ease) .12s forwards}
+.hero-badge svg{color:var(--gold)}
+.hero h1{font-family:"Aref Ruqaa",serif;font-size:clamp(2.8rem,7vw,5rem);line-height:1.08;color:var(--sand);text-shadow:0 12px 48px rgba(0,0,0,.55);opacity:0;animation:rise .95s var(--ease) .22s forwards}
+.hero-title-ar{display:inline-block;color:var(--sand);animation:titleGlow 5.5s ease-in-out infinite}
+@keyframes titleGlow{0%,100%{text-shadow:0 2px 24px rgba(0,0,0,.45),0 0 42px rgba(74,159,216,.12)}50%{text-shadow:0 2px 24px rgba(0,0,0,.45),0 0 64px rgba(74,159,216,.32),0 0 100px rgba(14,165,233,.12)}}
+.hero h1 .hero-sub{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:400;font-size:.42em;-webkit-text-fill-color:initial;color:var(--gold);letter-spacing:.12em;margin-top:.35rem;opacity:0;animation:rise .9s var(--ease) .38s forwards}
+.hero-tag{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--muted);max-width:46ch;opacity:0;animation:rise .95s var(--ease) .44s forwards}
+.hero-tag strong{color:var(--sand);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.5rem;opacity:0;animation:rise .95s var(--ease) .52s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,4vw,2.5rem);margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(74,159,216,.2);opacity:0;animation:rise 1s var(--ease) .62s forwards}
+.stat-num{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,2.75rem);color:var(--gold);line-height:1}
+.stat-label{font-size:.85rem;color:var(--muted)}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.35rem;color:var(--muted);font-size:.78rem;animation:floaty 3s ease-in-out infinite}
+.hero-scroll span{width:1px;height:42px;background:linear-gradient(var(--gold),transparent)}
+@media(max-width:768px){.hero-badge{backdrop-filter:none}}
+@keyframes floaty{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+/* Sections */
+.section{padding:clamp(4rem,10vw,7rem) clamp(1.25rem,5vw,4rem)}
+.section-head{text-align:center;max-width:720px;margin:0 auto 3rem}
+.section-kicker{font-family:"Cormorant Garamond",serif;font-size:.95rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.section-title{font-family:"Aref Ruqaa",serif;font-size:clamp(2rem,4.5vw,3rem);color:var(--sand);margin:.6rem 0 .85rem}
+.section-desc{color:var(--muted);font-size:1.02rem}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.stagger-1{transition-delay:.08s}.stagger-2{transition-delay:.16s}.stagger-3{transition-delay:.24s}.stagger-4{transition-delay:.32s}.stagger-5{transition-delay:.4s}.stagger-6{transition-delay:.48s}
+/* ABOUT */
+.about{background:radial-gradient(ellipse at 0% 0%,rgba(74,159,216,.08),transparent 50%),var(--bg-deep)}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:center;max-width:1200px;margin:0 auto}
+.about-art{position:relative;min-height:380px;border-radius:28px;background:linear-gradient(145deg,rgba(14,18,28,.95),rgba(15,47,54,.75));border:1px solid rgba(74,159,216,.22);overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.about-art::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,57,111,.15),transparent 50%);pointer-events:none;z-index:1}
+.about-photo{width:100%;height:100%;min-height:380px;object-fit:cover;display:block;position:relative;z-index:0}
+.about-copy p{color:var(--muted);margin-bottom:1rem;font-size:1.02rem}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.about-stats article{background:rgba(255,255,255,.03);border:1px solid rgba(74,159,216,.18);border-radius:18px;padding:1.25rem;text-align:center;transition:transform .45s var(--ease),box-shadow .45s,border-color .35s}
+.about-stats article:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 14px 40px rgba(74,159,216,.2)}
+.about-stats h3{font-family:"Cormorant Garamond",serif;font-size:clamp(1.75rem,3vw,2.25rem);color:var(--gold)}
+.about-stats p{font-size:.85rem;color:var(--muted)}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+/* MENU */
+.menu{background:linear-gradient(180deg,var(--bg-deep),#0a1018)}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin-bottom:2.25rem}
+.tab-btn{padding:.65rem 1.35rem;border-radius:999px;border:1px solid rgba(74,159,216,.28);background:rgba(14,18,28,.6);color:var(--muted);cursor:pointer;font-weight:600;transition:all .35s var(--ease)}
+.tab-btn:hover,.tab-btn.active{color:var(--ob-deep);background:linear-gradient(135deg,var(--sand),var(--ice));border-color:transparent;box-shadow:0 10px 32px rgba(0,57,111,.28)}
+.menu-panels{max-width:1200px;margin:0 auto}
+.menu-panel{display:none}
+.menu-panel.active{display:block;animation:fadeIn .6s var(--ease)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--bg-panel);border:1px solid rgba(255,255,255,.06);transition:transform .5s var(--ease),box-shadow .5s,border-color .35s}
+.card:hover{transform:translateY(-12px);box-shadow:0 28px 60px rgba(74,159,216,.22),0 0 0 1px rgba(74,159,216,.35)}
+.card-media{position:relative;height:clamp(200px,42vw,240px);overflow:hidden;background:#0a1f33}
+.card-media::before{content:"";position:absolute;inset:0;background:var(--tone,linear-gradient(145deg,var(--ob-mid),var(--bg-deep)));z-index:0}
+.card-media.has-photo::before{background:transparent}
+.card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 28%,rgba(1,26,45,.88));z-index:2;pointer-events:none}
+.card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:1;transition:transform .75s var(--ease)}
+.card:hover .card-photo{transform:scale(1.06)}
+.card-media.has-photo .card-glyph{display:none}
+.card-illus{position:absolute;inset:0;width:100%;height:100%;z-index:1;display:block;transition:transform .65s var(--ease)}
+.card-glyph{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:3;font-family:"Aref Ruqaa",serif;font-size:clamp(1.25rem,7vw,1.75rem);white-space:nowrap;color:rgba(224,242,254,.34);pointer-events:none;text-shadow:0 6px 20px rgba(0,0,0,.55)}
+.card:hover .card-photo{transform:scale(1.06)}
+.card:hover .card-illus{transform:scale(1.04)}
+.card-body{padding:1.35rem 1.35rem 1.5rem;display:grid;gap:.45rem}
+.card-title{font-family:"Aref Ruqaa",serif;font-size:1.28rem;color:var(--sand)}
+.card-sub{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold);font-size:.95rem}
+.card-desc{font-size:.88rem;color:var(--muted)}
+.card-price{font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--sand)}
+.card-price small{font-size:.75rem;color:var(--gold)}
+/* GALLERY */
+.gallery{background:var(--bg-deep)}
+.masonry{columns:3;column-gap:1.25rem;max-width:1200px;margin:0 auto}
+@media(max-width:900px){.masonry{columns:2}}@media(max-width:560px){.masonry{columns:1}}
+.g-item{break-inside:avoid;margin-bottom:1.25rem;border-radius:20px;overflow:hidden;position:relative;cursor:pointer;border:1px solid rgba(74,159,216,.15);transition:transform .55s var(--ease),box-shadow .55s}
+.g-item:hover{transform:scale(1.02);box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.g-item:not(.g-has-img):hover .g-visual::before{transform:scale(1.07)}
+.g-item.g-has-img .g-visual{background:none!important}
+.g-item.g-has-img .g-visual::before{
+inset:0;
+opacity:1;
+background:linear-gradient(180deg,rgba(0,57,111,.35),transparent 45%,rgba(1,26,45,.92));
+transform:none!important;
+transition:opacity .5s;
+}
+.g-visual .g-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;transition:transform .75s var(--ease)}
+.g-item.g-has-img:hover .g-visual .g-photo{transform:scale(1.06)}
+.g-visual{position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;background:#141c24}
+.g-visual::before{content:"";position:absolute;inset:-12%;transition:transform .75s var(--ease)}
+.gv-a .g-visual{background:linear-gradient(155deg,#0f2847,#020617)}
+.gv-a .g-visual::before{background:radial-gradient(circle at 35% 40%,rgba(74,159,216,.26),transparent 52%),repeating-linear-gradient(-25deg,transparent,transparent 14px,rgba(74,159,216,.045) 14px,rgba(74,159,216,.045) 15px)}
+.gv-b .g-visual{background:linear-gradient(145deg,#082f49,#0c1929)}
+.gv-b .g-visual::before{background:radial-gradient(circle at 70% 30%,rgba(34,211,238,.22),transparent 48%),linear-gradient(90deg,rgba(224,242,254,.06),transparent)}
+.gv-c .g-visual{background:linear-gradient(165deg,#123e6b,#020617)}
+.gv-c .g-visual::before{background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(8,47,73,.55),transparent),repeating-linear-gradient(0deg,transparent,transparent 22px,rgba(74,159,216,.04) 22px,rgba(74,159,216,.04) 23px)}
+.gv-d .g-visual{background:linear-gradient(135deg,#1e3a5f,#020617)}
+.gv-d .g-visual::before{background:radial-gradient(circle at 20% 25%,rgba(125,211,252,.2),transparent 45%),radial-gradient(circle at 85% 75%,rgba(3,105,161,.28),transparent 40%)}
+.gv-e .g-visual{background:linear-gradient(155deg,#0c4a6e,#082f49)}
+.gv-e .g-visual::before{background:conic-gradient(from 200deg at 60% 45%,rgba(74,159,216,.1),transparent,rgba(186,230,253,.08),transparent)}
+.gv-f .g-visual{background:linear-gradient(145deg,#172554,#020617)}
+.gv-f .g-visual::before{background:radial-gradient(circle at 50% 50%,rgba(74,159,216,.14),transparent 54%),linear-gradient(180deg,rgba(255,255,255,.035),transparent)}
+.g-visual::after{content:attr(data-mark);position:absolute;bottom:14px;left:14px;right:14px;z-index:2;font-family:"Aref Ruqaa",serif;font-size:clamp(1.6rem,10vw,2.5rem);color:rgba(255,255,255,.18);line-height:1;pointer-events:none}
+.g-overlay{position:absolute;inset:0;z-index:5;background:linear-gradient(180deg,transparent 35%,rgba(1,26,45,.94));display:flex;flex-direction:column;justify-content:flex-end;padding:1.25rem;opacity:0;transition:opacity .5s}
+.g-item:hover .g-overlay{opacity:1}
+.g-tag{align-self:flex-start;padding:.35rem .75rem;border-radius:999px;font-size:.72rem;background:rgba(212,184,120,.18);border:1px solid rgba(212,184,120,.45);color:var(--sand);margin-bottom:.5rem}
+.g-overlay h4{font-family:"Aref Ruqaa",serif;font-size:1.15rem}
+/* RESERVE */
+.reserve{background:radial-gradient(circle at 100% 0%,rgba(74,159,216,.12),transparent 45%),#06070c;border-block:1px solid rgba(74,159,216,.15)}
+.reserve-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);max-width:1100px;margin:0 auto;align-items:start}
+.reserve-form{display:grid;gap:1rem}
+.field{display:grid;gap:.4rem}
+.field label{font-size:.82rem;color:var(--muted)}
+.field input,.field select{padding:.85rem 1rem;border-radius:14px;border:1px solid rgba(74,159,216,.22);background:rgba(255,255,255,.04);color:var(--sand);transition:border-color .35s,box-shadow .35s,background .35s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft);background:rgba(255,255,255,.06)}
+.reserve-aside{color:var(--muted);font-size:.95rem;line-height:1.7}
+.reserve-aside strong{color:var(--sand)}
+@media(max-width:900px){.reserve-grid{grid-template-columns:1fr}}
+/* TESTIMONIALS */
+.testimonials{background:linear-gradient(180deg,#0a1018,var(--bg-deep))}
+.carousel-wrap{max-width:820px;margin:0 auto;position:relative}
+.carousel{position:relative;min-height:220px}
+.quote-slide{position:absolute;inset:0;padding:2.25rem clamp(1.25rem,4vw,2.75rem);border-radius:26px;background:linear-gradient(155deg,rgba(14,18,28,.95),rgba(15,47,54,.55));border:1px solid rgba(74,159,216,.22);box-shadow:0 28px 70px rgba(0,0,0,.4);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.quote-slide.active{opacity:1;transform:none;pointer-events:auto;position:relative}
+.quote-slide p{font-family:"Aref Ruqaa",serif;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--sand);line-height:1.75;margin-bottom:1.25rem}
+.quote-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;color:var(--muted);font-size:.88rem}
+.quote-meta span{font-weight:700;color:var(--gold)}
+.dots{display:flex;justify-content:center;gap:.45rem;margin-top:1.5rem}
+.dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.18);cursor:pointer;transition:transform .35s,background .35s}
+.dot.active{background:var(--gold);transform:scale(1.25)}
+/* CONTACT */
+.contact{background:var(--bg-deep)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(1.5rem,4vw,2.5rem);max-width:1200px;margin:0 auto;align-items:stretch}
+.info-card{background:rgba(14,18,28,.75);border:1px solid rgba(74,159,216,.2);border-radius:22px;padding:clamp(1.5rem,4vw,2.25rem);display:grid;gap:1.25rem}
+.info-row{display:flex;gap:1rem;align-items:flex-start}
+.hours-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.hours-table td{padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.hours-table td:last-child{text-align:left;color:var(--muted)}
+.map-wrap{border-radius:22px;overflow:hidden;border:1px solid rgba(74,159,216,.2);min-height:340px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.map-wrap iframe{width:100%;height:100%;min-height:340px;border:0}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+/* FOOTER */
+.footer{padding:3rem clamp(1.25rem,5vw,4rem) 2rem;background:#05060a;border-top:1px solid rgba(74,159,216,.15)}
+.footer-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:center}
+.social{display:flex;gap:.85rem}
+.social a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid rgba(74,159,216,.28);color:var(--sand);transition:all .35s var(--ease)}
+.social a:hover{background:var(--ob-light);color:var(--sand);border-color:transparent;transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,57,111,.35)}
+.footer-copy{font-size:.82rem;color:var(--muted);text-align:center;flex:1 1 100%;margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,.06)}
+.footer-copy em{color:var(--gold);font-style:normal}
+/* WhatsApp FAB */
+.wa-fab{position:fixed;bottom:1.35rem;right:1.35rem;left:auto;z-index:950;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#25d366,#128c7e);color:#fff;font-size:1.55rem;box-shadow:0 14px 40px rgba(37,211,102,.45);animation:pulse 2.2s ease-in-out infinite;transition:transform .35s var(--ease)}
+.wa-fab:hover{transform:scale(1.08)}
+@keyframes pulse{0%,100%{box-shadow:0 14px 40px rgba(37,211,102,.45)}50%{box-shadow:0 14px 52px rgba(37,211,102,.75),0 0 0 8px rgba(37,211,102,.12)}}
+@media(max-width:480px){.wa-fab{bottom:1rem;right:1rem;width:54px;height:54px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="ob-logo-icon" viewBox="0 0 147.4 150.83"><path fill="currentColor" d="M106.89,85.34c0,7.09-7,8.14-11.18,8.14-1.69,0-3,0-4-.13V77.26h3.89C99,77.26,106.89,78.05,106.89,85.34Z"/><path fill="currentColor" d="M96.15,69.89h-4.4V56.64A31.61,31.61,0,0,1,96,56.41c6.31,0,9.37,2.16,9.37,6.63C105.37,67.19,101.75,69.89,96.15,69.89Z"/><path fill="currentColor" d="M147.24,58.63c-1.21-5.34-9-8.34-11.36-13.16s.15-12.87-3.21-17.08S121,24.83,116.72,21.47s-5.39-11.65-10.29-14-12,1.89-17.37.67C83.89,7,79.23,0,73.7,0S63.51,7,58.34,8.12C53,9.34,45.78,5.13,41,7.45s-6.09,10.65-10.29,14-12.57,2.69-15.94,6.92-.87,12.19-3.23,17.08S1.37,53.29.16,58.63C-1,63.8,4.7,69.89,4.7,75.41S-1,87,.16,92.2c1.21,5.33,9,8.34,11.35,13.15s-.13,12.88,3.23,17.08,11.71,3.56,15.94,6.93,5.4,11.64,10.29,14,12-1.89,17.37-.67c5.17,1.17,9.83,8.13,15.36,8.13s10.19-7,15.36-8.13c5.34-1.22,12.55,3,17.37.67s6.09-10.65,10.29-14,12.57-2.7,15.95-6.93.86-12.18,3.21-17.07S146,97.53,147.24,92.2c1.18-5.17-4.54-11.27-4.54-16.79S148.42,63.8,147.24,58.63ZM51.06,101a26.05,26.05,0,1,1,26-26A26.08,26.08,0,0,1,51.06,101Zm60.56-4.9C108,99.4,102.21,101,93.91,101a74.31,74.31,0,0,1-9.92-.59l-1.13-.15v-50l1-.21a61.53,61.53,0,0,1,11.74-1c6.53,0,10.9,1.19,14.17,3.83a11.47,11.47,0,0,1,4.52,9.6A12.29,12.29,0,0,1,108,73a13.42,13.42,0,0,1,8.13,12.43A14.35,14.35,0,0,1,111.62,96.08ZM51.06,57.89a17,17,0,1,0,17,17A17,17,0,0,0,51.06,57.89Z"/></symbol>
+<symbol id="ob-logo-word" viewBox="0 0 145.98 31.92"><path fill="currentColor" d="M5.45,29c-3.06.23-3.6-2.24-4.39-2.64s-1.22.45-1,1.67,2.09,3.28,5.09,3.32c3.57,0,7.14-4.92,12.31-4.58,4.85.31,8.6,4,9.7,4.92h0l.05,0s0,0,0,0h0a.93.93,0,0,0,.7.17h0l.05,0h0c.26-.09.43-.43,0-1.44-.36-.83-4.27-7.07-9.22-7.54S9.88,28.63,5.45,29M22.82,7.23a12.06,12.06,0,0,1-1.42,4.59,21.38,21.38,0,0,1-4.77,5.53c-5.21,4.5-7,2.81-7,2.81-1-.85.28-4,.28-4,2.11-5,7.3-10.08,7.3-10.08.95-.71,1.28-.69,1.28-.69,3-.22,2.89-1.63,2.89-1.63,1.54.68,1.42,3.5,1.42,3.5m1,5.6a11,11,0,0,0,2.33-6.64C26.4.08,21.31.48,21.31.48,14.39,1.07,9.5,6.8,9.5,6.8c-1.6,2.09-1,2.42-1,2.42.15.47,1.83,1.18,1.83,1.18a34.58,34.58,0,0,0-3.23,5.67C5.65,19.12,5.73,21,6.12,22c.57,1.54,2.48,1.88,3.16,1.86a5.12,5.12,0,0,0,.94-.12h0l.19,0,.07,0c1.09-.3,5.52-1.83,10.61-7.44a27,27,0,0,0,2.47-3l.05-.07.26-.36Zm25.56-1.91s-1,1.68-1.3,2.38c0,0-.21.37-.31.5a25.11,25.11,0,0,1-3.48,3.63s-1.32,1.09.29-1.81a22.82,22.82,0,0,1,3.89-4.91s.68-.65.91-.47c0,0,.28.1,0,.68M37.13,12.5A7.05,7.05,0,0,1,39.65,10c.8-.1.44,1.14.44,1.14-.68,1.8-3,1.38-3,1.38M53.43,10c.26-.76-.49-1.66-.49-1.66a7.57,7.57,0,0,0-.91-1A2,2,0,0,0,50,7.05c-5.16,2.66-7.9,7.89-8.92,10.25a8.8,8.8,0,0,1-3.43,2c-3.15.41-1.74-3.77-1.74-3.77a8.28,8.28,0,0,0,3.45-.88,6.87,6.87,0,0,0,3.22-3.53c.8-2.28-.32-3.4-.32-3.4a2.06,2.06,0,0,0-2.62-.39,14.19,14.19,0,0,0-5.36,5.33h0C29.46,18.46,27,19,27,19c-2.23.74-1.38-1.89-1.38-1.89C27.46,11.92,29.79,10,29.79,10l.14-.1a1.16,1.16,0,0,0,.89.7c1.62.28,2.33-1.9,2.33-1.9a2.09,2.09,0,0,0,0-1.24h0v0A.92.92,0,0,0,33,7.16a2.28,2.28,0,0,0-1.89-.78h0a2.52,2.52,0,0,0-1.28.6,25.58,25.58,0,0,0-5.64,7.44c-3.36,6.78-1,7.82-1,7.82,3.31,2.2,9.09-4.57,9.09-4.57l.12-.16a7.76,7.76,0,0,0-.12,1.53,4.45,4.45,0,0,0,.62,2.48l0,.08h0a1.69,1.69,0,0,0,.28.32,3,3,0,0,0,2.41.62l.31,0h0a3.48,3.48,0,0,0,.44-.1l.14,0,.21-.07a8.31,8.31,0,0,0,1.06-.46l.23-.12.06,0h0a17.48,17.48,0,0,0,2-1.29,1.62,1.62,0,0,0,1.2,1.2c1.58.49,5.47-3.64,5.47-3.64,0,1.17.18,2.67.18,2.67.58,3.22,2.42,3.12,2.42,3.12a2.51,2.51,0,0,0,2-1.15,1.29,1.29,0,0,0,0-1.66,3.32,3.32,0,0,1-.37-.35,1,1,0,0,1-.2-.39,10.23,10.23,0,0,1,1.94-8.93,3.12,3.12,0,0,0,.7-1.28m16.06,12.3c1-1,.79-1.69.79-1.69h0a.92.92,0,0,0-.08-.27A1.9,1.9,0,0,0,69,19.48a4.37,4.37,0,0,1-2.06-2,13.13,13.13,0,0,1-.85-3.6S65.82,11.68,65,11.5a3,3,0,0,0-2.51.82,42.8,42.8,0,0,0-6.73,5.79s-.45-.13,1.09-3.53c0,0,1.7-3.63,2.27-4.77,0,0,.78-1.4.28-1.8,0,0-.25-.47-1.39.19a18.63,18.63,0,0,0-1.76,1.3,2.21,2.21,0,0,0-.42.6s-3.06,6.65-3.72,8.67c0,0-.92,1.87.8,2.65,0,0,1.55,1,3.27-1L62,15.33l.24-.19s.27-.25.29.66c0,0,.2,3.69,2.37,5.83h0l.07.06a5.14,5.14,0,0,0,1.45,1,4.55,4.55,0,0,0,.83.3,2,2,0,0,0,.53.09h0a2.44,2.44,0,0,0,1.76-.78M86.86,11.82s-2.23,4-8.2,8.91A42.44,42.44,0,0,1,79,14.8a20.4,20.4,0,0,1,7.55-4s1.24-.39.31,1.06m-7-1.75a21.17,21.17,0,0,1,2.64-6.36c1.29-.3,3.2-.67,3-.18,0,0-1,2.17-5.66,6.54m11.22-.6a2.62,2.62,0,0,0,0-.48.87.87,0,0,1,0-.11h0c-.22-1.33-1.78-1.22-1.78-1.22a20.2,20.2,0,0,0-5.52,1.51L83.92,9l2.17-2.32c2.62-2.6,3-4.25,3-4.25C89.71-.22,86.48,0,86.48,0A15.72,15.72,0,0,0,76.33,4c-.73.75-.24,1.07-.24,1.07l.66.39a1.45,1.45,0,0,0,1.15,0h0a33.25,33.25,0,0,0-2.35,8.87c-2,1.63-4.4,3.86-4.4,3.86-.54.52-.4.89-.18,1a2.43,2.43,0,0,0,.52.32,1,1,0,0,0,.73,0,14.26,14.26,0,0,0,3.14-2.22,22.55,22.55,0,0,0,.2,3.26c-3.29,3.63-1.9,4.32-1.9,4.32.6.49,1.72,0,1.72,0,7.5-3,14-11.45,14.52-12.28l0-.05a6.23,6.23,0,0,0,1.14-3.11m6.18.67s-1,1.69-1.3,2.39a4.56,4.56,0,0,1-.31.49,25.26,25.26,0,0,1-3.47,3.64s-1.33,1.09.28-1.82a22.7,22.7,0,0,1,3.9-4.91s.67-.65.9-.46c0,0,.29.1,0,.67m4-.94c.26-.76-.5-1.65-.5-1.65a6.81,6.81,0,0,0-.9-1,2,2,0,0,0-2.06-.28,19.41,19.41,0,0,0-7.6,7.65h0l-.06.1c-.28.5-.53,1-.74,1.4A12.45,12.45,0,0,0,88,19.27h0a1.57,1.57,0,0,0,1.22,1.55c1.58.49,5.48-3.63,5.48-3.63,0,1.16.18,2.67.18,2.67.57,3.22,2.41,3.11,2.41,3.11a2.45,2.45,0,0,0,2-1.15,1.26,1.26,0,0,0,0-1.65,2.41,2.41,0,0,1-.36-.36.82.82,0,0,1-.2-.38c-1-5.17,1.15-7.88,1.94-8.93a3.29,3.29,0,0,0,.7-1.29m25.85,3a7.07,7.07,0,0,1,2.52-2.51c.8-.11.44,1.14.44,1.14-.68,1.79-3,1.37-3,1.37m-15.51,4v0h0l0,0M146,9.55a.54.54,0,0,0-.32-.58,13,13,0,0,0-5.9-.53c.59-.83,1-1.31,1-1.31a3.06,3.06,0,0,0,1.12-1.77c.18-.93-.78-.93-.78-.93a3.63,3.63,0,0,0-1.79.78,19.79,19.79,0,0,0-3.06,4.06,15.21,15.21,0,0,0-2.59,1.13c-1.05.65-.74,1-.74,1,.08.5,1.48,1.17,1.48,1.17h0l-.05.12h0c-3.51,5.53-6.73,6.34-6.73,6.34-3.16.42-1.75-3.76-1.75-3.76a8.41,8.41,0,0,0,3.46-.89,6.87,6.87,0,0,0,3.22-3.53c.8-2.28-.32-3.39-.32-3.39a2.06,2.06,0,0,0-2.62-.39,14,14,0,0,0-6.41,7.65c-1.11,3.29-.81,5.31-.51,6.14a60.17,60.17,0,0,1-4.39-8.5,3.48,3.48,0,0,1,2.38-1.22c.5,0,1.59-1.15,1.59-1.15A2.18,2.18,0,0,0,123,8.84a.62.62,0,0,0-.46-.67,1.47,1.47,0,0,0-.66,0,14,14,0,0,0-4.95,2.86c1.59-3.34,3-6.05,3-6.05a2.63,2.63,0,0,0,.57-1.43c.1-1.06-1-.78-1-.78a4.66,4.66,0,0,0-2.33,1.53,96,96,0,0,0-4.91,10.34,1.23,1.23,0,0,0,0-.45c-.72-1.87-4.5-1.65-4.5-1.65a7.9,7.9,0,0,1-2.14-.14c-.5-.12,0-1,0-1a3.66,3.66,0,0,1,2.11-1.81,1.37,1.37,0,0,0,.41.11A5.47,5.47,0,0,0,110.67,9c.52-.31.65-.64.64-.92h0a.94.94,0,0,0-.08-.34,2.33,2.33,0,0,0-1.08-1.12h0a3.19,3.19,0,0,0-2.38,0,15.63,15.63,0,0,0-6.28,5.5,1.83,1.83,0,0,0,.14,2.28c1.36,1.72,6.1,1.39,6.1,1.39.73.05.09.66.09.66a21.35,21.35,0,0,1-5,3.77c-4.26,2.18-3.27,3.16-3.13,3.4l.14.16a1,1,0,0,0,1,.13,29.38,29.38,0,0,0,9.08-5.86A12,12,0,0,0,111,17a5.67,5.67,0,0,0,.53-.66l.07-.07c-1.14,2.93-1.76,4.88-1.76,4.88-.54,1.61.68,2.08.68,2.08.83.42,1.52-.23,1.94-.73a3.36,3.36,0,0,0,1-2.64,10.73,10.73,0,0,1,.29-1.54c.44-1.19.92-2.34,1.5-3.66,2.71,6.39,4.93,8.72,4.93,8.72a1.31,1.31,0,0,0,.89.42,1.82,1.82,0,0,0,1.37-.88,4.71,4.71,0,0,0,.49-1,.9.9,0,0,0,0-.53h0a2.69,2.69,0,0,0,.27.32,3.06,3.06,0,0,0,2.42.62l.31-.05h0l.44-.1.14,0,.21-.07a6.75,6.75,0,0,0,.86-.37h0a22.82,22.82,0,0,0,4.49-3.14,9.54,9.54,0,0,0-.28,2.42,2.78,2.78,0,0,0,0,.57s0,.06,0,.09a1.25,1.25,0,0,0,.07.23,1.12,1.12,0,0,0,1.09.87c1.09,0,2.16-1.5,2.16-1.5.62-.83.08-1.23.08-1.23-.29-.12-.31-.25-.31-.25A22.62,22.62,0,0,1,137.61,12l.13,0a10.23,10.23,0,0,1,3.06-.5,4.39,4.39,0,0,1,2.44.45h0l.06,0a1.47,1.47,0,0,0,.31.11.83.83,0,0,0,.85-.21A5.16,5.16,0,0,0,146,9.67a.2.2,0,0,0,0-.07.11.11,0,0,0,0,0"/></symbol>
+</defs>
+</svg>
+<div class="loader" id="loader" aria-hidden="true">
+<div class="brand ar-display">أوشن باسكت</div>
+<div class="sub en-display">Ocean Basket · Saudi Arabia</div>
+</div>
+<header class="nav transparent" id="nav">
+<a href="#hero" class="logo" aria-label="Ocean Basket السعودية — الرئيسية"><span class="logo-svg logo-svg--icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 147.4 150.83" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true"><use href="#ob-logo-icon"/></svg></span><span class="logo-svg logo-svg--word"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145.98 31.92" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true"><use href="#ob-logo-word"/></svg></span></a>
+<button class="nav-toggle" id="navToggle" aria-label="القائمة"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h16v2H4v-2z"/></svg></button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#about">القصة</a></li>
+<li><a href="#menu">القائمة</a></li>
+<li><a href="#gallery">التجربة</a></li>
+<li><a href="#reserve">الحجز</a></li>
+<li><a href="#contact">التواصل</a></li>
+</ul>
+<div class="nav-cta">
+<a class="btn btn-ghost" href="#menu">اكتشف القائمة</a>
+<a class="btn btn-gold" href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%88%D8%B4%D9%86%20%D8%A8%D8%A7%D8%B3%D9%83%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener">احجز طاولة</a>
+</div>
+</header>
+<section class="hero" id="hero">
+<div class="hero-bg" aria-hidden="true">
+<div class="hero-mesh"></div>
+<div class="hero-aurora"></div>
+<div class="hero-grain"></div>
+<div class="hero-orbs"><span></span><span></span><span></span><span></span></div>
+<svg class="hero-pattern" viewBox="0 0 900 700" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a9fd8" stop-opacity=".32"/><stop offset="1" stop-color="#0369a1" stop-opacity=".18"/></linearGradient></defs><g fill="none" stroke="url(#hl)" stroke-width=".55"><path d="M-40 520 Q220 460 450 505 T940 480"/><path d="M-40 560 Q240 620 480 555 T940 590"/><path d="M80 120 Q450 40 820 140"/><path opacity=".55" d="M120 200 Q460 280 780 200"/></g></svg>
+<div class="hero-vignette"></div>
+</div>
+<div class="hero-inner hero-split">
+<div class="hero-copy">
+<div class="hero-badge reveal stagger-1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C9 7 4 9 4 14a8 8 0 1016 0c0-5-5-7-8-12zm0 18a5 5 0 110-10 5 5 0 010 10z"/></svg> أوشن باسكت السعودية · هوية الأزرق المتوسطي #00396F</div>
+<h1 class="reveal stagger-2"><span class="hero-title-ar">وليمة بحرية بلا حدود</span><span class="hero-sub en-display">Ocean Basket Saudi Arabia</span></h1>
+<p class="hero-tag reveal stagger-3"><strong>من أعماق المحيط إلى مائدتك.</strong> صور عالية الدقة من موقعنا الرسمي، وألوان مطابقة لتجربة العلامة العالمية في المملكة.</p>
+<div class="hero-actions reveal stagger-4">
+<a class="btn btn-gold" href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%88%D8%B4%D9%86%20%D8%A8%D8%A7%D8%B3%D9%83%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> احجز طاولة</a>
+<a class="btn btn-ghost" href="#menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg> اكتشف قائمتنا</a>
+</div>
+<div class="hero-stats reveal stagger-5">
+<div><div class="stat-num en-display">٢٥+</div><div class="stat-label">سنوات الخبرة العالمية</div></div>
+<div><div class="stat-num en-display">١٢٠+</div><div class="stat-label">طبق بحري مختار</div></div>
+<div><div class="stat-num en-display">٩٨٪</div><div class="stat-label">رضا ضيوفنا في المملكة</div></div>
+</div>
+</div>
+<div class="hero-showcase reveal stagger-3">
+<div class="hero-visual-stage" id="heroVisualStage">
+<div class="hero-orbit-ring" aria-hidden="true"></div>
+<div class="hero-stack-plate" aria-hidden="true"></div>
+<div class="hero-main-stage">
+<div class="hero-frame-bevel">
+<div class="hero-img-cut">
+<img class="hero-main-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png" alt="وليمة بحرية من أوشن باسكت السعودية" width="1920" height="1080" decoding="async" fetchpriority="high">
+</div>
+<div class="hero-frame-corners" aria-hidden="true"></div>
+</div>
+<div class="hero-float-pic hero-float-pic--fish" aria-hidden="true"><img src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Fish-7c9tpu9qix4o4pifmdklucf2c.png" alt="" width="800" height="500" decoding="async"></div>
+<div class="hero-float-pic hero-float-pic--sushi" aria-hidden="true"><img src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/sushi-malta-7c9tuj4h7ronk526auzauf0l8.png" alt="" width="800" height="500" decoding="async"></div>
+<div class="hero-glass-chip hero-glass-chip--1"><span>سلال للمشاركة</span></div>
+<div class="hero-glass-chip hero-glass-chip--2"><span>سوشي يدوي مختار</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="hero-scroll" aria-hidden="true"><span></span> اسحب للأسفل</div>
+</section>
+<section class="section about" id="about">
+<div class="section-head reveal">
+<p class="section-kicker en-display">Rooted in Riyadh · Crafted by Sea</p>
+<h2 class="section-title">إرث بحرٍ يلتقي بكرم الضيافة</h2>
+<p class="section-desc">قصة أوشن باسكت في السعودية ليست مجرد مطعم — بل احتفاء بالبحر كما يُحتفى بالضيف.</p>
+</div>
+<div class="about-grid">
+<div class="about-art reveal stagger-1">
+<img class="about-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png" alt="أجواء أوشن باسكت" loading="lazy" decoding="async" width="1600" height="900">
+</div>
+<div class="about-copy reveal stagger-2">
+<p>نختار أفضل المحيطات، نُحكم النار على الطاسة، ونُنعم كل طبق بلمسة زرقاء لامعة وهدوء يشبه ضوء الشمس تحت الماء.</p>
+<p>تصميمنا مستوحى من خطوط الرمال والحرير — زخرفة تحترم الأصالة دون صخب، لتشعر أنك في منزلٍ فاخر يطل على البحر المتوسط.</p>
+<div class="about-stats">
+<article><h3 class="en-display" data-count="18">0</h3><p>سنوات الخبرة في المملكة</p></article>
+<article><h3 class="en-display" data-count="120">0</h3><p>عدد الأطباق المميزة</p></article>
+<article><h3 class="en-display" data-count="98">0</h3><p>رضا العملاء %</p></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section menu" id="menu">
+<div class="section-head reveal">
+<p class="section-kicker en-display">The Menu</p>
+<h2 class="section-title">قائمة تروي البحر حرفاً حرفاً</h2>
+<p class="section-desc">أسماء وأطباق مستوحاة من أقسام الموقع الرسمي لأوشن باسكت السعودية — كل صورة تقابل طبقاً أو عرضاً حقيقياً.</p>
+</div>
+<div class="tabs reveal stagger-1" role="tablist">
+<button class="tab-btn active" type="button" data-tab="t1" role="tab" aria-selected="true">من الشواية والطاسة</button>
+<button class="tab-btn" type="button" data-tab="t2" role="tab" aria-selected="false">سوشي وسواشي</button>
+<button class="tab-btn" type="button" data-tab="t3" role="tab" aria-selected="false">لمسة محلية وأجواء</button>
+</div>
+<div class="menu-panels">
+<div class="menu-panel active" id="t1" role="tabpanel">
+<div class="cards">
+<article class="card reveal stagger-1"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png" alt="سلال للمشاركة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سلال للمشاركة</h3><p class="card-sub">Sharing Platters</p><p class="card-desc">للمائدة كاملة كما يعرّفها الموقع — مأكولات بحرية للمشاركة بين الأصدقاء والعائلة.</p><p class="card-price">١٨٩ <small>ر.س</small></p></div></article>
+<article class="card reveal stagger-2"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Fish-7c9tpu9qix4o4pifmdklucf2c.png" alt="سمك وبطاطس" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سمك وبطاطس الشهير</h3><p class="card-sub">Our Fish & Chips</p><p class="card-desc">من أيقونات أوشن باسكت العالمية — سمك مقلي ومقرمش مع بطاطس.</p><p class="card-price">٧٩ <small>ر.س</small></p></div></article>
+<article class="card reveal stagger-3"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Meze-and-Starters-7c9ttq1iwawni8jiro28cp3d0.png" alt="مازة وبدايات" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">مازة وبدايات</h3><p class="card-sub">Meze & Starters</p><p class="card-desc">تشكيلة مقبلات وبدايات مستوحاة من روح المتوسط كما في الصفحة الرئيسية للعلامة.</p><p class="card-price">٥٩ <small>ر.س</small></p></div></article>
+</div>
+</div>
+<div class="menu-panel" id="t2" role="tabpanel">
+<div class="cards">
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/sushi-malta-7c9tuj4h7ronk526auzauf0l8.png" alt="سوشي للمشاركة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سوشي للمشاركة</h3><p class="card-sub">Sushi to Share</p><p class="card-desc">تشكيلة سوشي كما في قسم السوشي على الموقع السعودي — للطاولة كاملة.</p><p class="card-price">١٢٩ <small>ر.س</small></p></div></article>
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Sushi-For-2-7dymafdv3m2cmx5msvks4v70k.webp" alt="سوشي لشخصين" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سوشي لشخصين</h3><p class="card-sub">Sushi for 2</p><p class="card-desc">عرض «Sushi for 2» من الصفحة الرئيسية — للمحبين والمشاركة.</p><p class="card-price">١٠٩ <small>ر.س</small></p></div></article>
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Sushi-For-2-7dymafdptmp2dfjivnui5if8k.webp" alt="سوشي يدوي" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سوشي يدوي مختار</h3><p class="card-sub">Handpicked Sushi Rolls</p><p class="card-desc">لفائف ومكي محضّر يومياً — نفس خط السوشي المعروض على موقع أوشن باسكت السعودية.</p><p class="card-price">٩٩ <small>ر.س</small></p></div></article>
+</div>
+</div>
+<div class="menu-panel" id="t3" role="tabpanel">
+<div class="cards">
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/2022/03/localhome1.png" alt="طبق بحري سعودي" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">طبق بحري بلمسة محلية</h3><p class="card-sub">Saudi Seafood Plate</p><p class="card-desc">صورة الحملة المحلية على الموقع — مزيج بحري مع سلطة ومذاق يوناني خفيف يظهر في الإعلام الرسمي للفرع.</p><p class="card-price">٩٨ <small>ر.س</small></p></div></article>
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/home_find_restuarant-scaled-7bk056eh8jdghsgx0k3lezohg.jpg" alt="اعثر على مطعم" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">اعثر على مطعمك</h3><p class="card-sub">Find a Restaurant</p><p class="card-desc">نفس صورة قسم «اعثر على مطعم» في الموقع — أجواء الصالة وليس طبقاً محدداً؛ راجع القائمة في فرعك للأسعار.</p><p class="card-price"><small>حسب الفرع</small></p></div></article>
+<article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/2022/03/localhome2.png" alt="وليمة بحرية للعائلة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">وليمة بحرية على الطريقة السعودية</h3><p class="card-sub">Family Seafood Feast</p><p class="card-desc">لوحة الحملة الثانية على الصفحة المحلية — سمك ومأكولات بحرية وبطاطس وليمون كما في الصورة الرسمية.</p><p class="card-price">١٦٩ <small>ر.س</small></p></div></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section gallery" id="gallery">
+<div class="section-head reveal">
+<p class="section-kicker en-display">Atmosphere</p>
+<h2 class="section-title">تجربة تُروى بالصور</h2>
+<p class="section-desc">صور حقيقية من تجربة أوشن باسكت السعودية — أطباق، سوشي، وأجواء مطاعم بحجم يفيّض على الشاشات الكبيرة و4K.</p>
+</div>
+<div class="masonry">
+<div class="g-item gv-a g-has-img reveal stagger-1"><div class="g-visual" data-mark="ضيافة"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/home_find_restuarant-scaled-7bk056eh8jdghsgx0k3lezohg.jpg" alt="صالة ضيافة فاخرة" loading="lazy" decoding="async" width="1600" height="1067"></div><div class="g-overlay"><span class="g-tag">صالة الضيافة</span><h4>جلوس أنيق وضوء دافئ يليق باستقبال الضيوف</h4></div></div>
+<div class="g-item gv-b g-has-img reveal stagger-2"><div class="g-visual" data-mark="نار هادئة"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Fish-7c9tpu9qix4o4pifmdklucf2c.png" alt="سمك ومطبخ مفتوح" loading="lazy" decoding="async" width="1600" height="900"></div><div class="g-overlay"><span class="g-tag">المطبخ المفتوح</span><h4>لهيب هادئ يحرص على الطعم</h4></div></div>
+<div class="g-item gv-c g-has-img reveal stagger-3"><div class="g-visual" data-mark="سوشي"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/sushi-malta-7c9tuj4h7ronk526auzauf0l8.png" alt="" loading="lazy" decoding="async" width="1600" height="900"></div><div class="g-overlay"><span class="g-tag">شريط السوشي</span><h4>يد يابانية على قلب سعودي</h4></div></div>
+<div class="g-item gv-d g-has-img reveal stagger-4"><div class="g-visual" data-mark="خصوصية"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehome-7c9tq89ql62sfuw34vsmktuas.png" alt="طاولات خاصة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="g-overlay"><span class="g-tag">الطاولات الخاصة</span><h4>مساحات للاحتفال الصامت</h4></div></div>
+<div class="g-item gv-e g-has-img reveal stagger-5"><div class="g-visual" data-mark="غروب"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/2022/03/localhome1.png" alt="" loading="lazy" decoding="async" width="1600" height="900"></div><div class="g-overlay"><span class="g-tag">شرفة الغروب</span><h4>نسيم يشبه جدة في الخريف</h4></div></div>
+<div class="g-item gv-f g-has-img reveal stagger-6"><div class="g-visual" data-mark="تلألؤ"><img class="g-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Meze-and-Starters-7c9ttq1iwawni8jiro28cp3d0.png" alt="" loading="lazy" decoding="async" width="1600" height="900"></div><div class="g-overlay"><span class="g-tag">خلوة الذوق</span><h4>لمسة زرقاء قبل كل لقمة</h4></div></div>
+</div>
+</section>
+<section class="section reserve" id="reserve">
+<div class="section-head reveal">
+<p class="section-kicker en-display">Reservation</p>
+<h2 class="section-title">احجز مساحتك في البحر</h2>
+<p class="section-desc">املأ التفاصيل — سنفتح لك محادثة واتساب جاهزة برسالة تحتوي كل شيء.</p>
+</div>
+<div class="reserve-grid">
+<form class="reserve-form reveal stagger-1" id="resForm" novalidate>
+<div class="field"><label for="rName">الاسم الكامل</label><input id="rName" name="name" required autocomplete="name" placeholder="مثال: فيصل العتيبي"></div>
+<div class="field"><label for="rPhone">رقم الجوال</label><input id="rPhone" name="phone" required inputmode="tel" placeholder="05xxxxxxxx"></div>
+<div class="field"><label for="rDate">التاريخ</label><input id="rDate" name="date" type="date" required></div>
+<div class="field"><label for="rTime">الوقت</label><select id="rTime" name="time" required><option value="">اختر الوقت</option><option>١٢:٠٠ ظهراً</option><option>١:٠٠ مساءً</option><option>٢:٠٠ مساءً</option><option>٨:٠٠ مساءً</option><option>٩:٣٠ مساءً</option></select></div>
+<div class="field"><label for="rGuests">عدد الأشخاص</label><select id="rGuests" name="guests" required><option value="">عدد الضيوف</option><option>٢</option><option>٤</option><option>٦</option><option>٨+</option></select></div>
+<button class="btn btn-gold" type="submit"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> إرسال عبر واتساب</button>
+</form>
+<div class="reserve-aside reveal stagger-2">
+<p><strong>احتراماً لوقت ضيوفنا:</strong> نؤكد الحجز خلال دقائق خلال أوقات الذروة. للمجموعات أكثر من ١٢ شخصاً، اذكر ذلك في رسالة الواتساب.</p>
+<p>اللباس: أنيق كاجوال. الأطفال مرحب بهم — نقدّم مقاعد عالية وأطباق ناعمة للصغار.</p>
+</div>
+</div>
+</section>
+<section class="section testimonials" id="testimonials">
+<div class="section-head reveal">
+<p class="section-kicker en-display">Voices</p>
+<h2 class="section-title">شهادات من مسقط رأس الذوق</h2>
+</div>
+<div class="carousel-wrap reveal stagger-1">
+<div class="carousel" id="carousel">
+<div class="quote-slide active"><div class="stars" aria-label="٥ من ٥">★★★★★</div><p>«منذ الدخول حتى آخر لقمة — الإضاءة، الخدمة، طعم السمك… كأننا انتقلنا لمطعم في أثينا لكن بروح سعودية دافئة.»</p><div class="quote-meta"><span>نورة القحطاني</span><small>الرياض</small></div></div>
+<div class="quote-slide"><div class="stars" aria-label="٤٫٥ من ٥"><span class="star-full">★★★★</span><span class="star-half">★</span></div><p>«سوشيهم جريء ونظيف، والصلصات لا تغطي البحر بل تُبرزه. هذا ما أبحث عنه عندما أودّع العملاء على عشاء.»</p><div class="quote-meta"><span>فيصل الدوسري</span><small>جدة</small></div></div>
+<div class="quote-slide"><div class="stars" aria-label="٥ من ٥">★★★★★</div><p>«احتفلنا بذكرى زواجنا هنا. كل طبق كان لوحة، والقهوة العربية في النهاية لمست قلب أمي قبل أن تمسّني.»</p><div class="quote-meta"><span>لينا الحربي</span><small>الدمام</small></div></div>
+</div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+</div>
+</section>
+<section class="section contact" id="contact">
+<div class="section-head reveal">
+<p class="section-kicker en-display">Visit</p>
+<h2 class="section-title">زورنا حيث يلتقي البحر بالمدينة</h2>
+</div>
+<div class="contact-grid">
+<div class="info-card reveal stagger-1">
+<div class="info-row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg><div><strong>العنوان</strong><br>طريق الملك فهد، حي العليا — الرياض، المملكة العربية السعودية<br><small>(يُحدَّث حسب فرعك المحلي على oceanbasket.sa)</small></div></div>
+<div class="info-row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V21a1 1 0 01-1 1C10.29 22 2 13.71 2 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.2 2.2z"/></svg><div><strong>الهاتف</strong><br><a href="tel:+966112345678">+966 11 234 5678</a></div></div>
+<div class="info-row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg><div><strong>أوقات العمل</strong><br>
+<table class="hours-table"><tbody><tr><td>السبت — الخميس</td><td>١٢:٠٠ ظ — ١٢:٠٠ ص</td></tr><tr><td>الجمعة</td><td>١:٠٠ م — ١٢:٠٠ ص</td></tr></tbody></table>
+</div></div>
+</div>
+<div class="map-wrap reveal stagger-2">
+<iframe id="mapFrame" title="خريطة الموقع" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="about:blank" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.5!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDQyJzQ5LjAiTiA0NsKwNDAnMzEuMSJF!5e0!3m2!1sar!2ssa!4v1700000000000"></iframe>
+</div>
+</div>
+</section>
+<footer class="footer">
+<div class="footer-inner">
+<a href="#hero" class="logo logo--footer" aria-label="Ocean Basket السعودية — الرئيسية"><span class="logo-svg logo-svg--icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 147.4 150.83" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true"><use href="#ob-logo-icon"/></svg></span><span class="logo-svg logo-svg--word"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145.98 31.92" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true"><use href="#ob-logo-word"/></svg></span></a>
+<div class="social">
+<a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2m-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5M12 7a5 5 0 110 10 5 5 0 010-10m0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+<a href="https://snapchat.com" target="_blank" rel="noopener" aria-label="Snapchat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.206.793c.99 0 4.347.276 5.802 3.765 1.082 2.643.697 5.592-.387 7.425 2.088-.906 3.649.076 3.649 1.582 0 .714-.581 1.305-1.303 1.305-.697 0-1.441-.305-2.206-.305-.714 0-1.389.305-2.055.305-.938 0-1.938-.387-2.896-.918-.938.53-1.938.918-2.896.918-.666 0-1.341-.305-2.055-.305-.765 0-1.509.305-2.206.305-.722 0-1.303-.591-1.303-1.305 0-1.506 1.561-2.488 3.649-1.582-1.084-1.833-1.469-4.782-.387-7.425C7.859 1.069 11.216.793 12.206.793z"/></svg></a>
+<a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 11-2.88-2.88c.1 0 .21 0 .31.03V9.38a6.26 6.26 0 00-1-.09A6.33 6.33 0 005 15.67 6.33 6.33 0 0011.33 22a6.34 6.34 0 006.26-5.42V9.05a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-2.77-.48z"/></svg></a>
+<a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2H21l-6.563 7.49L22 22h-6.938l-5.433-6.835L5.22 22H2l7.078-8.07L2 2h7.063l4.908 6.194L18.244 2zm-2.52 18h1.831L8.27 3.872H6.365L15.724 20z"/></svg></a>
+</div>
+</div>
+<p class="footer-copy">© <span id="y"></span> أوشن باسكت السعودية. جميع الحقوق محفوظة.<br><em>تصميم بواسطة Artisan Grid Studio</em></p>
+</footer>
+<a class="wa-fab" href="https://wa.me/966500000000" target="_blank" rel="noopener" aria-label="واتساب"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<script>
+(function(){
+var loader=document.getElementById('loader');
+setTimeout(function(){loader.classList.add('hide');document.body.classList.add('page-ready');},900);
+var nav=document.getElementById('nav');
+var hero=document.getElementById('hero');
+function onScroll(){
+var h=hero.offsetHeight*.42;
+if(window.scrollY>h){nav.classList.remove('transparent');nav.classList.add('solid');}
+else{nav.classList.add('transparent');nav.classList.remove('solid');}
+}
+onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+var toggle=document.getElementById('navToggle');
+var links=document.getElementById('navLinks');
+toggle&&toggle.addEventListener('click',function(){links.classList.toggle('open');});
+document.querySelectorAll('.tab-btn').forEach(function(btn){
+btn.addEventListener('click',function(){
+document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');b.setAttribute('aria-selected','false');});
+btn.classList.add('active');btn.setAttribute('aria-selected','true');
+var id=btn.getAttribute('data-tab');
+document.querySelectorAll('.menu-panel').forEach(function(p){p.classList.toggle('active',p.id===id);});
+document.querySelectorAll('.menu-panel.active .reveal:not(.visible)').forEach(function(el){el.classList.add('visible');});
+});
+});
+var slides=document.querySelectorAll('.quote-slide');
+var dotsWrap=document.getElementById('dots');
+var idx=0;
+slides.forEach(function(_,i){
+var d=document.createElement('button');d.type='button';d.className='dot'+(i?'':' active');d.addEventListener('click',function(){go(i);});dotsWrap&&dotsWrap.appendChild(d);});
+function go(n){idx=(n+slides.length)%slides.length;slides.forEach(function(s,j){s.classList.toggle('active',j===idx);});if(!dotsWrap)return;Array.from(dotsWrap.children).forEach(function(d,j){d.classList.toggle('active',j===idx);});}
+setInterval(function(){go(idx+1);},5200);
+var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+var mapFrame=document.getElementById('mapFrame');
+if(mapFrame&&mapFrame.dataset.src){var mw=mapFrame.closest('.map-wrap');var mapIo=new IntersectionObserver(function(ent){ent.forEach(function(e){if(e.isIntersecting){mapFrame.src=mapFrame.dataset.src;mapIo.disconnect();}});},{rootMargin:'120px'});if(mw)mapIo.observe(mw);}
+document.querySelectorAll('.about-stats h3').forEach(function(el){
+var target=+el.getAttribute('data-count');if(!target)return;
+var io2=new IntersectionObserver(function(ent){ent.forEach(function(e){if(!e.isIntersecting)return;io2.disconnect();var cur=0;var step=Math.max(1,Math.round(target/40));var t=setInterval(function(){cur+=step;if(cur>=target){cur=target;clearInterval(t);}el.textContent=cur+(target===98?'%':'+');},26);});},{threshold:.5});io2.observe(el.closest('article'));
+});
+document.getElementById('y').textContent=new Date().getFullYear();
+var stage=document.getElementById('heroVisualStage');
+if(stage&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+stage.addEventListener('mousemove',function(e){
+var r=stage.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5;var y=(e.clientY-r.top)/r.height-.5;
+stage.style.setProperty('--hx',(x*11).toFixed(2)+'deg');stage.style.setProperty('--hy',(-y*9).toFixed(2)+'deg');
+});
+stage.addEventListener('mouseleave',function(){stage.style.setProperty('--hx','0deg');stage.style.setProperty('--hy','0deg');});
+}
+var form=document.getElementById('resForm');
+var waNumber='966500000000';
+form.addEventListener('submit',function(ev){
+ev.preventDefault();
+var fd=new FormData(form);
+var lines=['حجز جديد — أوشن باسكت السعودية','الاسم: '+fd.get('name'),'الجوال: '+fd.get('phone'),'التاريخ: '+fd.get('date'),'الوقت: '+fd.get('time'),'عدد الأشخاص: '+fd.get('guests')];
+var url='https://wa.me/'+waNumber+'?text='+encodeURIComponent(lines.join('\n'));
+window.open(url,'_blank');
+});
+var mq=window.matchMedia('(max-width:900px)');
+function navMob(){if(mq.matches){links.classList.remove('open');}}
+links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',navMob);});
+})();
+</script>
+</body>
+</html>
