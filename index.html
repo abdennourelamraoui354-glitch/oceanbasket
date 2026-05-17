@@ -15,12 +15,12 @@
 <link rel="apple-touch-icon" href="https://saudiarabia.oceanbasket.com/wp-content/themes/ocean-basket-child/images/favicon.png">
 <meta property="og:image" content="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png">
 <link rel="preconnect" href="https://saudiarabia.oceanbasket.com" crossorigin>
-<link rel="dns-prefetch" href="https://saudiarabia.oceanbasket.com">
+<link rel="dns-prefetch" href="https://dineselite.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Tajawal:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--ob:#00396f;--ob-deep:#001f38;--ob-mid:#045081;--ob-light:#4a9fd8;--bg-deep:#041c2e;--bg-panel:#082a45;--sand:#ffffff;--ice:#e8f4fc;--accent:#4a9fd8;--accent-2:#7ec8e3;--gold:#d4b878;--gold-soft:rgba(212,184,120,.38);--ember:#00396f;--sea:#0077b6;--text:#f8fafc;--muted:rgba(248,250,252,.72);--ease:cubic-bezier(.22,1,.36,1);--nav-h:76px}
+:root{--ob:#00396f;--ob-deep:#001f38;--ob-mid:#045081;--ob-light:#4a9fd8;--bg-deep:#041c2e;--bg-panel:#082a45;--sand:#ffffff;--ice:#e8f4fc;--accent:#4a9fd8;--accent-2:#7ec8e3;--gold:#d4b878;--gold-soft:rgba(212,184,120,.38);--ember:#00396f;--sea:#0077b6;--text:#f8fafc;--muted:rgba(248,250,252,.72);--ease:cubic-bezier(.22,1,.36,1);--nav-h:76px;--de-bg:#f1f5f9;--de-card:#ffffff;--de-border:#e2e8f0;--de-ink:#0f172a;--de-muted:#64748b}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
 body{font-family:"Tajawal","Segoe UI",sans-serif;background:var(--bg-deep);color:var(--text);line-height:1.65;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
@@ -34,7 +34,7 @@ img{max-width:100%;display:block;height:auto}
 .wa-fab .ico{width:1.45rem;height:1.45rem}
 .stars{color:var(--gold);font-size:1.08rem;letter-spacing:.18em;line-height:1;font-family:Georgia,"Times New Roman",serif;margin-bottom:1rem;display:block}
 .stars .star-half{display:inline-block;width:.47em;margin-inline-start:-.02em;overflow:hidden;vertical-align:top;opacity:.88}
-@media(prefers-reduced-motion:reduce){.hero-mesh,.hero-aurora,.hero-orbs span,.hero-scroll,.wa-fab,.hero-title-ar,.hero-main-photo,.hero-orbit-ring,.hero-stack-plate,.hero-float-pic,.hero-img-cut::after,.hero-main-stage,.hero-glass-chip,.hero-visual-stage{animation:none!important}.hero-visual-stage{--hx:0deg!important;--hy:0deg!important}.reveal{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.hero-mesh,.hero-aurora,.hero-orbs span,.hero-scroll,.wa-fab,.hero-title-ar,.hero-main-photo,.hero-orbit-ring,.hero-stack-plate,.hero-float-pic,.hero-img-cut::after,.hero-main-stage,.hero-glass-chip,.hero-visual-stage,.de-wow-shimmer{animation:none!important}.hero-visual-stage{--hx:0deg!important;--hy:0deg!important}.reveal{transition:none!important}}
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit;color:inherit}
 ::selection{background:var(--gold-soft);color:var(--bg-deep)}
@@ -173,6 +173,21 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
 /* MENU */
 .menu{background:linear-gradient(180deg,var(--bg-deep),#0a1018)}
+.menu-de-panel{max-width:880px;margin:0 auto;background:var(--de-card);border-radius:clamp(20px,4vw,28px);box-shadow:0 28px 90px rgba(0,0,0,.38),0 0 0 1px rgba(255,255,255,.08);overflow:hidden}
+.menu-de-brand{display:flex;align-items:center;gap:clamp(.85rem,3vw,1.25rem);padding:clamp(1rem,3vw,1.35rem) clamp(1.15rem,3vw,1.6rem);background:linear-gradient(180deg,#fff,var(--de-bg));border-bottom:1px solid var(--de-border)}
+.menu-de-logo{display:flex;align-items:center;color:var(--ob);line-height:0;flex-shrink:0}
+.menu-de-logo svg{width:clamp(42px,10vw,52px);height:auto;display:block}
+.menu-de-brand-text strong{display:block;font-size:clamp(1.05rem,2.8vw,1.2rem);color:var(--de-ink);letter-spacing:.04em}
+.menu-de-brand-text span{display:block;font-size:.82rem;color:var(--de-muted);margin-top:.2rem;line-height:1.45}
+.menu-de-brand-text .menu-de-link{color:var(--ob);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(0,57,111,.35);transition:border-color .25s,color .25s}
+.menu-de-brand-text .menu-de-link:hover{border-bottom-color:var(--gold);color:#045081}
+.menu-de-vat{margin:0;padding:.62rem clamp(1.15rem,3vw,1.6rem);font-size:.76rem;line-height:1.5;color:var(--de-muted);background:#eef2f7;border-bottom:1px solid var(--de-border)}
+.menu--de .tabs{margin:0;padding:clamp(.85rem,2.5vw,1.1rem) clamp(1rem,2.5vw,1.35rem);justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:.55rem;border-bottom:1px solid var(--de-border);background:#fff;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.menu--de .tabs::-webkit-scrollbar{height:6px}
+.menu--de .tabs::-webkit-scrollbar-thumb{background:var(--de-border);border-radius:999px}
+.menu--de .tab-btn{flex-shrink:0;border-radius:999px;border:1px solid var(--de-border);background:#fff;color:var(--de-ink);font-size:.84rem;padding:.58rem 1.15rem}
+.menu--de .tab-btn:hover{background:#f8fafc;border-color:rgba(0,57,111,.35);color:var(--ob)}
+.menu--de .tab-btn.active{color:#fff;background:var(--ob);border-color:var(--ob);box-shadow:0 10px 28px rgba(0,57,111,.28)}
 .tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin-bottom:2.25rem}
 .tab-btn{padding:.65rem 1.35rem;border-radius:999px;border:1px solid rgba(74,159,216,.28);background:rgba(14,18,28,.6);color:var(--muted);cursor:pointer;font-weight:600;transition:all .35s var(--ease)}
 .tab-btn:hover,.tab-btn.active{color:var(--ob-deep);background:linear-gradient(135deg,var(--sand),var(--ice));border-color:transparent;box-shadow:0 10px 32px rgba(0,57,111,.28)}
@@ -200,6 +215,61 @@ button,input,select{font:inherit;color:inherit}
 .card-desc{font-size:.88rem;color:var(--muted)}
 .card-price{font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--sand)}
 .card-price small{font-size:.75rem;color:var(--gold)}
+.menu--de .menu-panels{padding:clamp(1rem,3vw,1.5rem);background:var(--de-bg);max-width:none;margin:0}
+.menu--de .cards{grid-template-columns:1fr;gap:.85rem}
+.menu--de .card{display:flex;flex-direction:row;align-items:stretch;background:var(--de-card);border:1px solid var(--de-border);box-shadow:0 6px 22px rgba(15,23,42,.07)}
+.menu--de .card:hover{transform:translateY(-5px);box-shadow:0 14px 36px rgba(0,57,111,.12);border-color:rgba(0,57,111,.22)}
+.menu--de .card-media{width:clamp(96px,22vw,118px);min-height:112px;height:auto;flex-shrink:0;border-radius:0;border-start-start-radius:18px;border-end-start-radius:18px}
+.menu--de .card-media::after{background:linear-gradient(to bottom,transparent 40%,rgba(15,23,42,.06))}
+.menu--de .card-body{position:relative;padding:1rem clamp(4.5rem,14vw,5.75rem) 1rem 1.1rem;flex:1;align-content:start}
+.menu--de .card-price{position:absolute;inset-inline-end:.95rem;top:50%;transform:translateY(-50%);margin:0;color:var(--ob);font-family:"Tajawal","Segoe UI",sans-serif;font-size:1.12rem}
+.menu--de .card-price small{color:#0369a1;font-weight:600}
+.menu--de .card-title{color:var(--de-ink)}
+.menu--de .card-sub{color:#0e7490;font-style:normal;font-weight:600;font-size:.84rem;font-family:"Tajawal","Segoe UI",sans-serif}
+.menu--de .card-desc{color:var(--de-muted);font-size:.81rem;line-height:1.55}
+.de-app-cta{max-width:880px;margin:clamp(1.75rem,4vw,2.5rem) auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem;padding:clamp(1.1rem,3vw,1.35rem) clamp(1.25rem,3vw,1.75rem);border-radius:20px;border:1px solid rgba(74,159,216,.28);background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(0,57,111,.12))}
+.de-app-cta p{font-size:.88rem;color:var(--muted);margin:.35rem 0 0;max-width:46ch;line-height:1.55}
+.de-app-cta strong{font-size:1.02rem;color:var(--sand);display:block;font-weight:600}
+.de-app-cta .btn-de{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:999px;font-weight:600;font-size:.86rem;background:var(--de-card);color:var(--ob);border:1px solid var(--de-border);box-shadow:0 10px 28px rgba(0,0,0,.2);transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;text-decoration:none}
+.de-app-cta .btn-de:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 14px 36px rgba(212,184,120,.18)}
+@media(max-width:560px){.menu--de .card{flex-direction:column}.menu--de .card-media{width:100%;min-height:160px;border-radius:18px 18px 0 0}.menu--de .card-body{padding:1rem;padding-inline-end:1rem;padding-block-end:1.25rem}.menu--de .card-price{position:static;transform:none;margin-top:.65rem;text-align:start;border-top:1px dashed var(--de-border);padding-top:.65rem;width:100%}}
+/* DINE'S ELITE — WOW bridge & loyalty */
+.de-wow-bridge{position:relative;overflow:hidden;padding:clamp(2rem,6vw,3.35rem) clamp(1.25rem,5vw,4rem);background:linear-gradient(118deg,#001429 0%,var(--ob) 40%,#03649e 68%,#011627 100%);border-block:1px solid rgba(212,184,120,.28)}
+.de-wow-inner{max-width:1120px;margin:0 auto;display:grid;gap:clamp(1.25rem,4vw,2rem);grid-template-columns:minmax(0,1.38fr) auto;align-items:center;position:relative;z-index:2}
+.de-wow-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.55rem}
+.de-wow-title{font-family:"Aref Ruqaa",serif;font-size:clamp(1.5rem,4.2vw,2.25rem);color:var(--sand);line-height:1.22;margin-bottom:.55rem;text-shadow:0 14px 40px rgba(0,0,0,.45)}
+.de-wow-copy p{color:var(--muted);font-size:.96rem;max-width:54ch;line-height:1.68}
+.de-wow-actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:flex-end}
+@media(max-width:860px){.de-wow-inner{grid-template-columns:1fr;text-align:center}.de-wow-actions{justify-content:center}}
+.de-wow-shimmer{position:absolute;inset:0;background:linear-gradient(102deg,transparent 40%,rgba(255,255,255,.11) 50%,transparent 60%);background-size:240% 100%;animation:deShimmer 7s ease-in-out infinite;pointer-events:none;z-index:1;opacity:.9}
+@keyframes deShimmer{0%{background-position:130% 0}100%{background-position:-130% 0}}
+.btn-de-wow{border-color:rgba(212,184,120,.5)!important;background:rgba(255,255,255,.07)!important;color:var(--sand)!important}
+.btn-de-wow:hover{border-color:var(--gold)!important;box-shadow:0 0 36px var(--gold-soft)!important}
+.menu-de-toolbar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;padding:.9rem clamp(1rem,3vw,1.35rem);background:#fff;border-bottom:1px solid var(--de-border)}
+.menu-de-toolbar label{flex:1;min-width:min(100%,240px);display:flex;align-items:center;gap:.55rem;padding:.58rem 1rem;border-radius:999px;border:1px solid var(--de-border);background:var(--de-bg)}
+.menu-de-toolbar label svg{flex-shrink:0;opacity:.5;color:var(--ob)}
+.menu-de-toolbar input{flex:1;border:0;background:transparent;color:var(--de-ink);font-size:.88rem;min-width:0}
+.menu-de-toolbar input:focus{outline:none}
+.menu-de-toolbar input::placeholder{color:#94a3b8}
+.menu-cat-head{padding:0 0 .85rem;margin-bottom:.75rem;border-bottom:1px solid var(--de-border)}
+.menu-cat-ar{font-family:"Aref Ruqaa",serif;font-size:clamp(1.22rem,3.5vw,1.58rem);color:var(--ob);margin-bottom:.15rem}
+.menu-cat-en{font-size:.93rem;color:var(--de-muted);margin:0 0 .5rem;letter-spacing:.07em}
+.menu-panel-vat{font-size:.74rem;color:var(--de-muted);margin:0;line-height:1.5}
+.menu--de .card{position:relative}
+.card-fav{position:absolute;inset-inline-start:11px;top:11px;z-index:8;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.94);border:1px solid var(--de-border);color:#e11d48;font-size:.85rem;line-height:1;box-shadow:0 8px 20px rgba(15,23,42,.12);pointer-events:none}
+.card-tax-hint{font-size:.66rem;color:#94a3b8;margin:.2rem 0 0;line-height:1.35}
+.menu--de .card.card--hidden{display:none!important}
+.de-loyalty{position:relative;overflow:hidden}
+.de-loyalty .section-head{position:relative;z-index:2}
+.de-loyalty .section-title{font-size:clamp(2rem,5vw,2.85rem)}
+.de-loyalty .section-desc{font-size:1.05rem;max-width:640px;margin-inline:auto}
+.de-loyalty-lead{display:block;font-size:1.08rem;margin-bottom:.75rem;letter-spacing:.05em;color:var(--gold);font-family:"Cormorant Garamond",Georgia,serif}
+.de-loyalty-disc{font-size:.78rem;color:rgba(248,250,252,.52);max-width:760px;margin:1rem auto 0;line-height:1.6}
+.de-store-row{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1.85rem;position:relative;z-index:2}
+.de-store-row a{display:inline-flex;align-items:center;justify-content:center;padding:.68rem 1.35rem;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:var(--sand);font-weight:600;font-size:.86rem;transition:transform .35s var(--ease),border-color .35s,background .35s,box-shadow .35s}
+.de-store-row a:hover{transform:translateY(-4px);border-color:var(--gold);background:rgba(255,255,255,.14);box-shadow:0 16px 44px rgba(0,0,0,.35)}
+.de-loyalty-glow{position:absolute;inset:-40%;background:radial-gradient(circle at 30% 40%,rgba(74,159,216,.18),transparent 45%),radial-gradient(circle at 78% 62%,rgba(212,184,120,.12),transparent 42%);pointer-events:none;z-index:0}
+.de-loyalty-mesh{position:absolute;inset:0;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;pointer-events:none;z-index:1}
 /* GALLERY */
 .gallery{background:var(--bg-deep)}
 .masonry{columns:3;column-gap:1.25rem;max-width:1200px;margin:0 auto}
@@ -305,6 +375,8 @@ transition:opacity .5s;
 <li><a href="#gallery">التجربة</a></li>
 <li><a href="#reserve">الحجز</a></li>
 <li><a href="#contact">التواصل</a></li>
+<li><a href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">Dine's Elite</a></li>
+<li><a href="#elite-app">التطبيق</a></li>
 </ul>
 <div class="nav-cta">
 <a class="btn btn-ghost" href="#menu">اكتشف القائمة</a>
@@ -328,6 +400,7 @@ transition:opacity .5s;
 <div class="hero-actions reveal stagger-4">
 <a class="btn btn-gold" href="https://wa.me/966500000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20%D8%A3%D9%88%D8%B4%D9%86%20%D8%A8%D8%A7%D8%B3%D9%83%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> احجز طاولة</a>
 <a class="btn btn-ghost" href="#menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg> اكتشف قائمتنا</a>
+<a class="btn btn-de-wow" href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">منيو Dine's Elite</a>
 </div>
 <div class="hero-stats reveal stagger-5">
 <div><div class="stat-num en-display">٢٥+</div><div class="stat-label">سنوات الخبرة العالمية</div></div>
@@ -356,6 +429,20 @@ transition:opacity .5s;
 </div>
 <div class="hero-scroll" aria-hidden="true"><span></span> اسحب للأسفل</div>
 </section>
+<section class="de-wow-bridge" aria-label="تجربة Dine's Elite">
+<div class="de-wow-inner">
+<div class="de-wow-copy">
+<span class="de-wow-tag">Dine's Elite · Saudi Arabia</span>
+<h2 class="de-wow-title">نفس روح المنيو الرقمي الرسمي — مع لمسة أوشن باسكت الزرقاء</h2>
+<p>منصة <strong>Dine's Elite</strong> تعرض أصناف أوشن باسكت بأسماء إنجليزية وعربية، أسعار، وتبويب فئات — هنا طبّقنا ذلك على تجربة واحدة فاخرة بالكامل بالأزرق، الصور الرسمية، وروابط مباشرة للصفحة المرجعية.</p>
+</div>
+<div class="de-wow-actions">
+<a class="btn btn-gold" href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">افتح المنيو على Dine's Elite</a>
+<a class="btn btn-de-wow" href="#menu">معاينة الواجهة هنا</a>
+</div>
+</div>
+<div class="de-wow-shimmer" aria-hidden="true"></div>
+</section>
 <section class="section about" id="about">
 <div class="section-head reveal">
 <p class="section-kicker en-display">Rooted in Riyadh · Crafted by Sea</p>
@@ -377,19 +464,36 @@ transition:opacity .5s;
 </div>
 </div>
 </section>
-<section class="section menu" id="menu">
+<section class="section menu menu--de" id="menu">
 <div class="section-head reveal">
-<p class="section-kicker en-display">The Menu</p>
-<h2 class="section-title">قائمة تروي البحر حرفاً حرفاً</h2>
-<p class="section-desc">أسماء وأطباق مستوحاة من أقسام الموقع الرسمي لأوشن باسكت السعودية — كل صورة تقابل طبقاً أو عرضاً حقيقياً.</p>
+<p class="section-kicker en-display">The Menu · Dine's Elite style</p>
+<h2 class="section-title">قائمة كمنيو رقمي أنيق</h2>
+<p class="section-desc">تصميم مستوحى من تجربة <strong>Dine's Elite</strong> لعرض الأطباق بأسماء عربية وإنجليزية وأسعار واضحة — مع روابط للمنصة الرسمية.</p>
 </div>
-<div class="tabs reveal stagger-1" role="tablist">
+<div class="menu-de-panel reveal stagger-1">
+<div class="menu-de-brand">
+<a class="menu-de-logo" href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer" title="Ocean Basket على Dine's Elite" aria-label="Ocean Basket على Dine's Elite"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 147.4 150.83" preserveAspectRatio="xMidYMid meet" focusable="false" aria-hidden="true"><use href="#ob-logo-icon"/></svg></a>
+<div class="menu-de-brand-text">
+<strong class="en-display">Ocean Basket</strong>
+<span>أوشن باسكت السعودية — عرض بنفس أسلوب المنيو الرقمي على <a class="menu-de-link" href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">dineselite.com</a></span>
+</div>
+</div>
+<p class="menu-de-vat">الأسعار أدناه للتوضيح البصري فقط وتختلف حسب الفرع؛ يُرجى اعتماد المنيو المعروض في المطعم أو التطبيق لتأكيد <strong>ضريبة القيمة المضافة</strong> والإجمالي.</p>
+<div class="tabs stagger-1" role="tablist">
 <button class="tab-btn active" type="button" data-tab="t1" role="tab" aria-selected="true">من الشواية والطاسة</button>
 <button class="tab-btn" type="button" data-tab="t2" role="tab" aria-selected="false">سوشي وسواشي</button>
 <button class="tab-btn" type="button" data-tab="t3" role="tab" aria-selected="false">لمسة محلية وأجواء</button>
 </div>
+<div class="menu-de-toolbar">
+<label for="menuSearch"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C8.01 14 6 11.99 6 9.5S8.01 5 10.5 5 15 7.01 15 9.5 12.99 14 10.5 14z"/></svg><input type="search" id="menuSearch" placeholder="ابحث في الأطباق (عربي أو English)..." autocomplete="off" enterkeyhint="search"></label>
+</div>
 <div class="menu-panels">
 <div class="menu-panel active" id="t1" role="tabpanel">
+<header class="menu-cat-head reveal">
+<h3 class="menu-cat-ar">من الشواية والطاسة</h3>
+<p class="menu-cat-en en-display">From the Grill &amp; Pan</p>
+<p class="menu-panel-vat">كما في واجهة Dine's Elite: راجع السعر المعروض مع أو بدون <strong>ضريبة القيمة المضافة ١٥٪</strong> حسب إعدادات فرعك قبل الطلب.</p>
+</header>
 <div class="cards">
 <article class="card reveal stagger-1"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/homehomehome-7c9tqbi86a4uznclp3z4klw04.png" alt="سلال للمشاركة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سلال للمشاركة</h3><p class="card-sub">Sharing Platters</p><p class="card-desc">للمائدة كاملة كما يعرّفها الموقع — مأكولات بحرية للمشاركة بين الأصدقاء والعائلة.</p><p class="card-price">١٨٩ <small>ر.س</small></p></div></article>
 <article class="card reveal stagger-2"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Fish-7c9tpu9qix4o4pifmdklucf2c.png" alt="سمك وبطاطس" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سمك وبطاطس الشهير</h3><p class="card-sub">Our Fish & Chips</p><p class="card-desc">من أيقونات أوشن باسكت العالمية — سمك مقلي ومقرمش مع بطاطس.</p><p class="card-price">٧٩ <small>ر.س</small></p></div></article>
@@ -397,6 +501,11 @@ transition:opacity .5s;
 </div>
 </div>
 <div class="menu-panel" id="t2" role="tabpanel">
+<header class="menu-cat-head reveal">
+<h3 class="menu-cat-ar">سوشي وسواشي</h3>
+<p class="menu-cat-en en-display">Sushi &amp; Rolls</p>
+<p class="menu-panel-vat">كل بند يمكن أن يظهر مع سطر ضريبة كما على المنصة الرقمية — التحقق من الفاتورة هو المعتمد.</p>
+</header>
 <div class="cards">
 <article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/sushi-malta-7c9tuj4h7ronk526auzauf0l8.png" alt="سوشي للمشاركة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سوشي للمشاركة</h3><p class="card-sub">Sushi to Share</p><p class="card-desc">تشكيلة سوشي كما في قسم السوشي على الموقع السعودي — للطاولة كاملة.</p><p class="card-price">١٢٩ <small>ر.س</small></p></div></article>
 <article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/Sushi-For-2-7dymafdv3m2cmx5msvks4v70k.webp" alt="سوشي لشخصين" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">سوشي لشخصين</h3><p class="card-sub">Sushi for 2</p><p class="card-desc">عرض «Sushi for 2» من الصفحة الرئيسية — للمحبين والمشاركة.</p><p class="card-price">١٠٩ <small>ر.س</small></p></div></article>
@@ -404,12 +513,25 @@ transition:opacity .5s;
 </div>
 </div>
 <div class="menu-panel" id="t3" role="tabpanel">
+<header class="menu-cat-head reveal">
+<h3 class="menu-cat-ar">لمسة محلية وأجواء</h3>
+<p class="menu-cat-en en-display">Local Touch &amp; Ambience</p>
+<p class="menu-panel-vat">بعض العناصر تعرض أجواء أو حملات وليست طبقاً بسعر ثابت — كما في تجربة QR والمنيو الديناميكي.</p>
+</header>
 <div class="cards">
 <article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/2022/03/localhome1.png" alt="طبق بحري سعودي" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">طبق بحري بلمسة محلية</h3><p class="card-sub">Saudi Seafood Plate</p><p class="card-desc">صورة الحملة المحلية على الموقع — مزيج بحري مع سلطة ومذاق يوناني خفيف يظهر في الإعلام الرسمي للفرع.</p><p class="card-price">٩٨ <small>ر.س</small></p></div></article>
 <article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/nf_image/home_find_restuarant-scaled-7bk056eh8jdghsgx0k3lezohg.jpg" alt="اعثر على مطعم" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">اعثر على مطعمك</h3><p class="card-sub">Find a Restaurant</p><p class="card-desc">نفس صورة قسم «اعثر على مطعم» في الموقع — أجواء الصالة وليس طبقاً محدداً؛ راجع القائمة في فرعك للأسعار.</p><p class="card-price"><small>حسب الفرع</small></p></div></article>
 <article class="card reveal"><div class="card-media has-photo"><img class="card-photo" src="https://saudiarabia.oceanbasket.com/wp-content/uploads/sites/21/2022/03/localhome2.png" alt="وليمة بحرية للعائلة" loading="lazy" decoding="async" width="1600" height="900"></div><div class="card-body"><h3 class="card-title">وليمة بحرية على الطريقة السعودية</h3><p class="card-sub">Family Seafood Feast</p><p class="card-desc">لوحة الحملة الثانية على الصفحة المحلية — سمك ومأكولات بحرية وبطاطس وليمون كما في الصورة الرسمية.</p><p class="card-price">١٦٩ <small>ر.س</small></p></div></article>
 </div>
 </div>
+</div>
+</div>
+<div class="de-app-cta reveal stagger-2">
+<div>
+<strong>حمّل تطبيق Dine's Elite</strong>
+<p>برنامج الولاء الرسمي على مستوى المملكة لعلامات تشمل أوشن باسكت — منيو رقمي، مكافآت، وعروض كما على الموقع المرجعي.</p>
+</div>
+<a class="btn-de" href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">صفحة أوشن باسكت على Dine's Elite</a>
 </div>
 </section>
 <section class="section gallery" id="gallery">
@@ -460,6 +582,21 @@ transition:opacity .5s;
 <div class="quote-slide"><div class="stars" aria-label="٥ من ٥">★★★★★</div><p>«احتفلنا بذكرى زواجنا هنا. كل طبق كان لوحة، والقهوة العربية في النهاية لمست قلب أمي قبل أن تمسّني.»</p><div class="quote-meta"><span>لينا الحربي</span><small>الدمام</small></div></div>
 </div>
 <div class="dots" id="dots" aria-hidden="true"></div>
+</div>
+</section>
+<section class="section de-loyalty" id="elite-app">
+<div class="de-loyalty-glow" aria-hidden="true"></div>
+<div class="de-loyalty-mesh" aria-hidden="true"></div>
+<div class="section-head reveal">
+<p class="section-kicker en-display">Dine's Elite App</p>
+<h2 class="section-title">حمّل تطبيق Dine's Elite وافتح مكافآت حصرية</h2>
+<p class="section-desc"><span class="de-loyalty-lead en-display">Download Dine's Elite App &amp; Unlock Exclusive Rewards!</span> انضم إلى برنامج ولاء Dine's Elite واستمتع بعروض ومكافآت عند علامات تشمل <strong>Ocean Basket</strong> و<strong>Applebee's</strong> و<strong>IHOP</strong> — كما يظهر على المنصة الرسمية.</p>
+<p class="de-loyalty-disc"><strong>Disclaimer</strong> · علامة IHOP: يتوفر تطبيق Dine's Elite حصرياً في مناطق وسط وشرق المملكة وفق ما تنشره المنصة — راجع التطبيق أو الموقع للتفاصيل المحدثة.</p>
+<div class="de-store-row">
+<a href="https://dineselite.com/en/restaurants/ocean-basket/" target="_blank" rel="noopener noreferrer">منيو أوشن باسكت على الويب</a>
+<a href="https://dineselite.com/" target="_blank" rel="noopener noreferrer">dineselite.com</a>
+<a href="#menu">العودة لمعاينة التصميم</a>
+</div>
 </div>
 </section>
 <section class="section contact" id="contact">
@@ -515,6 +652,7 @@ btn.classList.add('active');btn.setAttribute('aria-selected','true');
 var id=btn.getAttribute('data-tab');
 document.querySelectorAll('.menu-panel').forEach(function(p){p.classList.toggle('active',p.id===id);});
 document.querySelectorAll('.menu-panel.active .reveal:not(.visible)').forEach(function(el){el.classList.add('visible');});
+filterMenuCards();
 });
 });
 var slides=document.querySelectorAll('.quote-slide');
@@ -541,9 +679,34 @@ stage.style.setProperty('--hx',(x*11).toFixed(2)+'deg');stage.style.setProperty(
 });
 stage.addEventListener('mouseleave',function(){stage.style.setProperty('--hx','0deg');stage.style.setProperty('--hy','0deg');});
 }
+var menuSearch=document.getElementById('menuSearch');
+function filterMenuCards(){
+var q=(menuSearch&&menuSearch.value||'').trim().toLowerCase().replace(/\s+/g,' ');
+document.querySelectorAll('.menu-panel.active .card').forEach(function(card){
+var txt=card.textContent.toLowerCase().replace(/\s+/g,' ');
+card.classList.toggle('card--hidden',!!q&&txt.indexOf(q)<0);
+});
+}
+menuSearch&&menuSearch.addEventListener('input',filterMenuCards);
+document.querySelectorAll('.menu--de .card').forEach(function(card){
+if(card.querySelector('.card-fav'))return;
+var h=document.createElement('span');
+h.className='card-fav';
+h.setAttribute('aria-hidden','true');
+h.textContent='\u2665';
+card.appendChild(h);
+});
+document.querySelectorAll('.menu--de .card .card-body').forEach(function(body){
+if(body.querySelector('.card-tax-hint'))return;
+var price=body.querySelector('.card-price');
+var t=document.createElement('p');
+t.className='card-tax-hint';
+t.textContent='ضريبة القيمة المضافة حسب الفرع — كما في منيو Dine\'s Elite';
+if(price)body.insertBefore(t,price);else body.appendChild(t);
+});
 var form=document.getElementById('resForm');
 var waNumber='966500000000';
-form.addEventListener('submit',function(ev){
+form&&form.addEventListener('submit',function(ev){
 ev.preventDefault();
 var fd=new FormData(form);
 var lines=['حجز جديد — أوشن باسكت السعودية','الاسم: '+fd.get('name'),'الجوال: '+fd.get('phone'),'التاريخ: '+fd.get('date'),'الوقت: '+fd.get('time'),'عدد الأشخاص: '+fd.get('guests')];
